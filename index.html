@@ -8,7 +8,7 @@
 </head>
 <body>
 <header><div class="shell bar"><a href="#top" class="brand"><span class="brandmark" aria-hidden="true">ƒ</span> Forth in Weights</a>
-<nav aria-label="Primary"><a href="#controller">Controller</a><a href="#downloads">Downloads</a><a href="https://github.com/BANTAM-ADMIN/forth-in-weights-lab" target="_blank" rel="noopener">GitHub ↗</a></nav></div></header>
+<nav aria-label="Primary"><a href="showcase/browser.html">Live model</a><a href="#downloads">Downloads</a><a href="https://github.com/BANTAM-ADMIN/forth-in-weights-lab" target="_blank" rel="noopener">GitHub ↗</a></nav></div></header>
 <main id="top">
 <section class="hero shell" aria-labelledby="title">
 <div class="copy"><div class="kicker"><i></i> Hexaforth / transformer experiments</div>
@@ -23,7 +23,7 @@
 <div class="meter"><div class="shell metrics"><div><strong>9,131,805</strong><span>drawing tokens checked</span></div><div><strong>2,048</strong><span>escape counts emitted</span></div><div><strong>0</strong><span>next-token mismatches in the frame</span></div></div></div>
 <section id="controller" class="shell exhibit"><div class="sectionhead"><div class="kicker"><i></i> The resident controller</div><h2>One bit changes<br><em>the next command.</em></h2>
 <p>Qwen sees the same sign-off question each time. Select the workspace event or invert the Forth word. Inspect the tokens the 4B checkpoint actually generated in each recorded run.</p>
-<a class="textlink" href="experiments/self-invocation/replay.html">Compare the full replies ↗</a></div>
+<a class="textlink" href="experiments/self-invocation/replay.html">Compare the full replies ↗</a><br><a class="textlink" href="showcase/browser.html">Run the 0.6B model in your browser ↗</a></div>
 <div class="console"><div class="consolehead">Qwen3-4B <span>Recorded CPU decode</span></div>
 <fieldset><legend>Latest workspace event</legend><div class="choices"><label><input type="radio" name="event" value="1" checked> File edited</label><label><input type="radio" name="event" value="0"> Check passed</label></div></fieldset>
 <fieldset><legend>Resident Forth word</legend><div class="choices code"><label><input type="radio" name="word" value="flag @" checked> flag @</label><label><input type="radio" name="word" value="flag @ 1 xor"> flag @ 1 xor</label></div></fieldset>
@@ -32,7 +32,7 @@
 <article><h3>Hexaforth-16</h3><p>Download the processor that drew the picture. Supply a boot record and generate a fresh execution trace.</p><a href="https://huggingface.co/DevParker/Forth-in-Weights-Hexaforth16" target="_blank" rel="noopener">Processor weights ↗</a></article>
 <article><h3>Self-invoking Qwen</h3><p>The 4B checkpoint chooses when to consult Forth. The smaller 0.6B build exposes the programmable controller and a one-pass guard.</p><a href="https://huggingface.co/DevParker/Forth-in-Weights-Qwen3-4B-GGUF" target="_blank" rel="noopener">4B GGUF ↗</a> <a href="https://huggingface.co/DevParker/Forth-in-Weights-Qwen3-0.6B-GGUF" target="_blank" rel="noopener">0.6B GGUF ↗</a></article>
 <article><h3>The coding harness</h3><p>Follow a real Factory session as the controller routes tools, a check fails, and Qwen revises its assembler patch.</p><a href="docs/forth-replay.html">Replay the repair ↗</a></article>
-</div><p class="method">The drawing replay follows a reference-proposed trace checked against the processor’s next-token predictions. The controller replay shows freely generated tokens from the combined GGUF. The host supplies events and performs the requested I/O.</p></div></section>
+</div><p class="method"><a href="https://huggingface.co/DevParker/Forth-in-Weights-Qwen3.5-4B-Join" target="_blank" rel="noopener">Download the hidden-state arithmetic adapters ↗</a><br><br>The drawing replay follows a reference-proposed trace checked against the processor’s next-token predictions. The controller replay shows freely generated tokens from the combined GGUF. The host supplies events and performs the requested I/O.</p></div></section>
 </main><footer class="shell"><span>Forth in Weights</span><a href="https://github.com/BANTAM-ADMIN/forth-in-weights-lab/blob/main/docs/WRITEUP.md" target="_blank" rel="noopener">Read the research account ↗</a></footer>
 <noscript>The interactive captures require JavaScript. The model cards and research account are available through the links above.</noscript>
 </body></html>

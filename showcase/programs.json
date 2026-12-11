@@ -1,0 +1,14 @@
+{
+  "flag @": {
+    "0": "[fiw:i0:b000][fiw:i1:0000][fiw:i2:0000][fiw:i3:0000][fiw:i4:0000][fiw:i5:0000][fiw:i6:0000][fiw:i7:0000][fiw:edited][fiw:checked]",
+    "1": "[fiw:i0:b000][fiw:i1:0000][fiw:i2:0000][fiw:i3:0000][fiw:i4:0000][fiw:i5:0000][fiw:i6:0000][fiw:i7:0000][fiw:checked][fiw:edited]"
+  },
+  "flag @ 1 xor": {
+    "0": "[fiw:i0:b000][fiw:i1:8001][fiw:i2:646c][fiw:i3:0000][fiw:i4:0000][fiw:i5:0000][fiw:i6:0000][fiw:i7:0000][fiw:edited][fiw:checked]",
+    "1": "[fiw:i0:b000][fiw:i1:8001][fiw:i2:646c][fiw:i3:0000][fiw:i4:0000][fiw:i5:0000][fiw:i6:0000][fiw:i7:0000][fiw:checked][fiw:edited]"
+  },
+  "flag @ if 0 flag ! 1 else 0 then": {
+    "0": "[fiw:i0:b000][fiw:i1:2006][fiw:i2:8000][fiw:i3:f000][fiw:i4:8001][fiw:i5:0007][fiw:i6:8000][fiw:i7:0000][fiw:edited][fiw:checked]",
+    "1": "[fiw:i0:b000][fiw:i1:2006][fiw:i2:8000][fiw:i3:f000][fiw:i4:8001][fiw:i5:0007][fiw:i6:8000][fiw:i7:0000][fiw:checked][fiw:edited]"
+  }
+}

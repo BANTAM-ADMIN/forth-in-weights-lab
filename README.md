@@ -4,7 +4,7 @@
 
 [![A Forth computer in transformer weights and its recorded 64 by 32 Mandelbrot frame](docs/media/forth-in-weights.png)](https://huggingface.co/spaces/DevParker/forth-in-weights)
 
-**[Open the interactive exhibit](https://huggingface.co/spaces/DevParker/forth-in-weights)** · [Watch the Mandelbrot draw itself](https://bantam-admin.github.io/forth-in-weights-lab/docs/forth-mandelbrot.html) · [Replay a coding agent at work](https://bantam-admin.github.io/forth-in-weights-lab/docs/forth-replay.html) · [Download the 4B GGUF](https://huggingface.co/DevParker/Forth-in-Weights-Qwen3-4B-GGUF)
+**[Open the interactive exhibit](https://huggingface.co/spaces/DevParker/forth-in-weights)** · **[Run Qwen on your browser’s CPU](https://bantam-admin.github.io/forth-in-weights-lab/showcase/browser.html)** · [Watch the Mandelbrot draw itself](https://bantam-admin.github.io/forth-in-weights-lab/docs/forth-mandelbrot.html) · [Replay a coding agent at work](https://bantam-admin.github.io/forth-in-weights-lab/docs/forth-replay.html) · [Download the 4B GGUF](https://huggingface.co/DevParker/Forth-in-Weights-Qwen3-4B-GGUF)
 
 ## Watch a program change Qwen’s mind
 
@@ -51,8 +51,9 @@ There is also a hidden-state arithmetic interface. A learned head selects operan
 | [Hexaforth-16 · bfloat16 Safetensors](https://huggingface.co/DevParker/Forth-in-Weights-Hexaforth16) | The standalone processor used for the drawing. Generate a new program’s execution trace. |
 | [Qwen3-4B · self-invoking F16 GGUF](https://huggingface.co/DevParker/Forth-in-Weights-Qwen3-4B-GGUF) | Ask the sign-off question. Change the event or the word and inspect the resulting command. |
 | [Qwen3-0.6B · programmable F16 GGUF](https://huggingface.co/DevParker/Forth-in-Weights-Qwen3-0.6B-GGUF) | Ask Qwen to begin with `Action` and exercise a branch, flag write or the specialized pending-check guard. |
+| [Qwen3.5-4B arithmetic adapters](https://huggingface.co/DevParker/Forth-in-Weights-Qwen3.5-4B-Join) | Connect Qwen’s hidden state to the eight-operation Forth dispatch word or the wider thirteen-operation calculator. |
 
-With the Hugging Face CLI and a CPU build of llama.cpp, start the 4B checkpoint:
+The [browser lab](https://bantam-admin.github.io/forth-in-weights-lab/showcase/browser.html) runs the actual 0.6B F16 GGUF in WebAssembly. The [local web UI](live/README.md) serves the 4B model from Docker. For the command-line 4B demo, start the checkpoint with the Hugging Face CLI and a CPU build of llama.cpp:
 
 ```sh
 hf download DevParker/Forth-in-Weights-Qwen3-4B-GGUF forth-self-invoking-4b-f16.gguf --local-dir .
