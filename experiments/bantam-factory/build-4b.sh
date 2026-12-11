@@ -4,7 +4,7 @@ here=$(cd -- "$(dirname -- "$0")" && pwd)
 project=$(cd "$here/../.." && pwd)
 repo="${HF_HUB_CACHE:-$HOME/.cache/huggingface/hub}/models--Qwen--Qwen3-4B"
 snapshot=1cfa9a7208912126459214e8b04321603b3df60c
-weights=${FIW_ARTIFACTS:-/media/deveraux/STORAGE/forth-in-weights/bantam-4b}
+weights=${FIW_ARTIFACTS:-$project/out/artifacts/bantam-4b}
 mkdir -p "$weights/hf" "$project/out/bantam-factory"
 scratch=$(mktemp -d "$project/out/bantam-factory/build-4b-XXXXXXXX")
 trap 'rm -rf -- "$scratch"' EXIT

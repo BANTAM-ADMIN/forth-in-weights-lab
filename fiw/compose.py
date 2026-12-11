@@ -1,5 +1,5 @@
 """The composition test: two organ operations in a row, nothing written out between.
-(docs/design-compose.md)
+
 
     python -m fiw.compose chain --seed 1 --steps 4000            # blind: cannot see the numbers
     python -m fiw.compose chain --seed 1 --steps 4000 --sighted

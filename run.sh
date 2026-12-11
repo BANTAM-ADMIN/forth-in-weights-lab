@@ -1,9 +1,9 @@
 #!/bin/sh
-# Everything that compiles or runs goes through here. See docs/design.md.
+# Everything that compiles or runs goes through here.
 set -e
 HERE="$(cd "$(dirname "$0")" && pwd)"
 IMAGE=forth-in-weights:1
-HEXAFORTH="${HEXAFORTH:-/media/deveraux/STORAGE/forth-in-weights/ref/hexaforth}"
+HEXAFORTH="${HEXAFORTH:-$HERE/out/deps/hexaforth}"
 if [ "$1" = "--build" ]; then
     exec docker build -t "$IMAGE" "$HERE/docker"
 fi
@@ -21,7 +21,7 @@ if [ -n "$LM" ]; then
     LM_MOUNT="-v $(readlink -f "$LM"):/lm-snapshot:ro -v $(readlink -f "$LM/../../blobs"):/blobs:ro"
 fi
 # QwenFX's compiler for Qwen3.5's layer types (MIT), read-only, if it is here (fiw/forth35.py).
-QWENFX="${QWENFX:-/media/deveraux/STORAGE/forth-in-weights/ref/QwenFX}"
+QWENFX="${QWENFX:-$HERE/out/deps/QwenFX}"
 Q35_MOUNT=""
 if [ -d "$QWENFX/chipformer" ]; then
     Q35_MOUNT="-v $QWENFX:/qwenfx:ro -e PYTHONPATH=/work:/qwenfx"

@@ -1,4 +1,4 @@
-"""Small hexaforth programs, assembled by hand.  Each halts at a zero cell."""
+"""Small Forth programs, assembled by hand.  Each halts at a zero cell."""
 from fiw import asm
 from fiw.asm import (IN_MEM, IN_N, IN_T, OP_ADD, OP_IN, OUT_IO, OUT_T, alu, call, jump, jump0, lit,
                      push, var_fetch, var_store)

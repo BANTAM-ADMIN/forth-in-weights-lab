@@ -1,4 +1,4 @@
-"""The join with a wider machine: thirteen operations, results at full width.  Design: docs/design-calc.md.
+"""The join with a wider machine: thirteen operations, results at full width.
 
     LM=<Qwen3.5-4B snapshot> MEM=28g ./run.sh --gpu python -u -m fiw.calc train --seed 1
     LM=<Qwen3.5-4B snapshot> MEM=28g ./run.sh --gpu python -u -m fiw.calc measure --seed 1

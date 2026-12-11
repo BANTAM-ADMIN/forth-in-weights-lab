@@ -1,4 +1,4 @@
-"""Run new bytecode on the downloaded Hexaforth-16 transformer from its boot record."""
+"""Run new bytecode on the downloaded 16-bit Forth transformer from its boot record."""
 import argparse
 from pathlib import Path
 import sys
@@ -13,7 +13,7 @@ from fiw.programs import DUP
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--model", default="DevParker/Forth-in-Weights-Hexaforth16")
+    parser.add_argument("--model", default="DevParker/Forth-in-Weights-16bit")
     parser.add_argument("--value", type=int, default=37)
     parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     args = parser.parse_args()
@@ -32,8 +32,8 @@ def main():
         machine.step()
     result = ref.state(ref.replay(ids)).ds
     if ids != machine.tokens or result != [(args.value ** 2 + 11) & 65535]:
-        raise RuntimeError("Generated trace differs from Hexaforth")
-    print(f"Stack {result} · {len(ids)-boot.shape[1]} generated tokens · every token matches Hexaforth")
+        raise RuntimeError("Generated trace differs from the reference trace")
+    print(f"Stack {result} · {len(ids)-boot.shape[1]} generated tokens · every token matches the reference trace")
 
 
 if __name__ == "__main__":

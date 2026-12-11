@@ -1,4 +1,4 @@
-"""The language model using a computed result.  Design: docs/design-use.md.
+"""The language model using a computed result.
 
     python -m fiw.use --router /work/out/lm/weights-seed2-wide-blind-rank8.pt
 

@@ -44,9 +44,9 @@ The client supplies the program, the event history and the question. The model s
 
 An extra Qwen3 block fetches one of eight instruction slots from the prompt and reads the latest flag write using attention. Its feed-forward weights implement the instruction transitions. Each generated state token carries the next instruction position and up to two Boolean stack values. A store can affect a later invocation when its original token history is retained. The checkpoint also includes a specialized one-pass pending-check guard. The recorded suite compared five programs over four event histories and two trigger conditions with the native C VM, matching all 40 traces and verdicts.
 
-The 4B sibling learns when to invoke this controller. The Mandelbrot uses the project's separate [Hexaforth-16 processor](https://huggingface.co/DevParker/Forth-in-Weights-Hexaforth16).
+The 4B sibling learns when to invoke this controller. The Mandelbrot uses the project's separate [16-bit Forth processor](https://huggingface.co/DevParker/Forth-in-Weights-16bit).
 
-[Controller trials](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/tree/main/experiments/llama-harness) · [Model builder](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/blob/main/experiments/llama-harness/build_model.py) · [Research record](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/blob/main/docs/WRITEUP.md)
+[Controller trials](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/tree/main/experiments/llama-harness) · [Model builder](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/blob/main/experiments/llama-harness/build_model.py) · [How it works](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/blob/main/docs/WRITEUP.md)
 
 ## File and attribution
 
@@ -56,4 +56,4 @@ F16 GGUF. SHA-256 for `forth-controller-0.6b-f16.gguf`:
 76870c93381ced5122b8fd413c33dd2a5f9eca7f1f19ff53cab1aa913bd1a4e8
 ```
 
-Derived from [Qwen/Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B), with added controller weights, vocabulary and output connections. The original Qwen weights are distributed under Apache 2.0. The included LICENSE reproduces the upstream license. Hexaforth is by Wes Brown. The earlier full processor uses Divyansh Agrawal’s QwenFX compiler. This release includes the combined GGUF and its embedded tokenizer.
+Derived from [Qwen/Qwen3-0.6B](https://huggingface.co/Qwen/Qwen3-0.6B), with added controller weights, vocabulary and output connections. The original Qwen weights are distributed under Apache 2.0. The included LICENSE reproduces the upstream license. This release includes the combined GGUF and its embedded tokenizer.

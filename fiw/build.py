@@ -12,7 +12,7 @@ from fiw import circuit, spec
 
 
 def compile_model():
-    """(weights, config) of the transformer that is the hexaforth-16 circuit."""
+    """(weights, config) of the transformer that is the 16-bit Forth circuit."""
     return compile_graph(circuit.build(), vocab_size=spec.VOCAB_SIZE)
 
 
@@ -46,7 +46,7 @@ def forward(w: dict[str, np.ndarray], config: dict, tokens: list[int]) -> tuple[
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Build the hexaforth-16 transformer weights")
+    ap = argparse.ArgumentParser(description="Build the 16-bit Forth transformer weights")
     ap.add_argument("--out", type=Path, default=None, help="write the weights here as .npz")
     args = ap.parse_args()
     w, config = compile_model()

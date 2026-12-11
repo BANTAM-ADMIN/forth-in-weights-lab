@@ -1,4 +1,4 @@
-"""One checkpoint that is both Qwen3.5-4B and the Forth machine.  Design: docs/design-merge.md.
+"""One checkpoint that is both Qwen3.5-4B and the Forth machine.
 
     LM=<Qwen3.5-4B snapshot> MEM=44g ./run.sh python -u -m fiw.merge35 build            # CPU, about 25 GB of memory
     LM=<Qwen3.5-4B snapshot> MEM=44g ./run.sh --gpu python -u -m fiw.merge35 text

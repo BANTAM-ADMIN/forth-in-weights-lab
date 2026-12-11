@@ -8,7 +8,7 @@ app_file: index.html
 pinned: false
 short_description: Replay a Forth processor and change Qwen's next command
 models:
-- DevParker/Forth-in-Weights-Hexaforth16
+- DevParker/Forth-in-Weights-16bit
 - DevParker/Forth-in-Weights-Qwen3-4B-GGUF
 - DevParker/Forth-in-Weights-Qwen3-0.6B-GGUF
 - DevParker/Forth-in-Weights-Qwen3.5-4B-Join

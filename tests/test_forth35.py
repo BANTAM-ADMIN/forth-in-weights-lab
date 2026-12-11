@@ -1,4 +1,4 @@
-"""hexaforth-16 in Qwen3.5's layer types: the circuit, and the stock model built from it, against the reference machine.
+"""16-bit Forth in Qwen3.5's layer types: the circuit, and the stock model built from it, against the reference machine.
 
 Run alone: this needs QwenFX's chipformer, and the other tests need the older vendored one.
     MEM=24g ./run.sh --gpu python -m pytest tests/test_forth35.py -s

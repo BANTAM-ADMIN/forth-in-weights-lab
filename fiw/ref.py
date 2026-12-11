@@ -1,4 +1,4 @@
-"""hexaforth-16, in Python, as a machine that writes its own trace.
+"""16-bit Forth, in Python, as a machine that writes its own trace.
 
 The semantics are vm.c's (lines 289-496 of the clone).  vm.c keeps the top of
 each stack in a register; here a stack is its array and nothing else: the top

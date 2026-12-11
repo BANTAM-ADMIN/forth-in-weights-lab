@@ -1,4 +1,4 @@
-"""hexaforth-16 as a circuit in Qwen3.5's own layer types.
+"""16-bit Forth as a circuit in Qwen3.5's own layer types.
 
     python -m fiw.forth35
 

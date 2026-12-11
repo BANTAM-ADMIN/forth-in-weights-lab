@@ -1,5 +1,5 @@
 """The reflex test: does a small model, shown only questions and answers, learn to use
-the machine's arithmetic sitting in its own layers?  (docs/design-reflex.md)
+the machine's arithmetic sitting in its own layers?
 
     python -m fiw.reflex organ  --seed 1 --steps 6000
     python -m fiw.reflex plain  --seed 1 --steps 6000

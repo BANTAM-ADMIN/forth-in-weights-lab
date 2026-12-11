@@ -18,7 +18,7 @@ Run the model card’s server command first. The example client also accepts `--
 
 ## Boot the Forth kernel and draw a fresh frame
 
-The released [Hexaforth-16 checkpoint](https://huggingface.co/DevParker/Forth-in-Weights-Hexaforth16) runs short programs on CPU or CUDA without the original compiler. To reproduce the original kernel experiment from source you need Docker, NVIDIA Container Toolkit for GPU use, and two pinned source checkouts. Run the following from the public repository root:
+The released [16-bit Forth processor](https://huggingface.co/DevParker/Forth-in-Weights-16bit) runs short programs on CPU or CUDA without the original compiler. To reproduce the original kernel experiment from source you need Docker, NVIDIA Container Toolkit for GPU use, and two pinned source checkouts. Run the following from the public repository root:
 
 ```sh
 mkdir -p out/deps
@@ -38,4 +38,4 @@ The build downloads dependencies. The experiment container runs with networking 
 
 ## Follow the experiments
 
-The [model-checked frame JSON](showcase/evidence/mandelbrot.json) includes a count, timing and instruction sample for every pixel. The [original run log](showcase/evidence/mandelbrot-run.log) records the drawing and compilation totals. The [intervention evidence](experiments/self-invocation/evidence.json) contains raw token IDs and replies for normal, inverted and substituted verdicts. The [Factory evidence](experiments/bantam-factory/evidence.json) covers the coding runs and independent grades. The original research launchers under `experiments/` document their external checkouts and historical artifact paths. The standalone release clients above use the downloaded weights directly.
+The [model-checked frame JSON](showcase/evidence/mandelbrot.json) includes a count, timing and instruction sample for every pixel. The [original run log](showcase/evidence/mandelbrot-run.log) records the drawing and compilation totals. The [intervention evidence](experiments/self-invocation/evidence.json) contains raw token IDs and replies for normal, inverted and substituted verdicts. The [Factory evidence](experiments/bantam-factory/evidence.json) covers the coding runs and independent grades.

@@ -1,6 +1,0 @@
-{
-  "source": "experiments/self-invocation/selection/stride/stride.py",
-  "test": "test_stride.py",
-  "request": "Fix the two index helpers in stride.py. For a sequence of count items, last_index must return its last zero-based index, or -1 for an empty sequence. valid_index must report whether index refers to an item. Counts are nonnegative.",
-  "restore_after_first_pass": true
-}

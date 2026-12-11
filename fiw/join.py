@@ -1,5 +1,5 @@
 """The join: one language model directs the Forth machine from its hidden state and takes
-the result back into its hidden state.  Design and criteria: docs/design-join.md.
+the result back into its hidden state.
 
     LM=<Qwen3.5-4B snapshot> MEM=28g ./run.sh --gpu python -u -m fiw.join train --seed 1
     LM=<Qwen3.5-4B snapshot> MEM=28g ./run.sh --gpu python -u -m fiw.join measure --seed 1
@@ -585,7 +585,7 @@ def train_gate(j: Joined, arithmetic: list[str], file: str, lr: float = 1e-3, st
 
 @torch.no_grad()
 def measure(j: Joined, q: dict, port: Port, batch: int = 32, live: int = 50) -> dict:
-    """The criteria of docs/design-join.md on one set of questions."""
+    """Score the join on one set of questions."""
     n_q, start = len(q["text"]), time.time()
     route, n, x, go = j.routes(q["text"])
     values = by_reference(route, n, x)

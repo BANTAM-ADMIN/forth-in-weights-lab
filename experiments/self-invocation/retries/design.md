@@ -1,9 +1,0 @@
-# Full-history retries and model-written repairs
-
-Use the same four output rows and the same Qwen3-4B Factory GGUF. Fit on authored decision and informational requests, with teacher-forced conversations that include failed checks, edits, passes, reopened work and repeated handoff questions. Retain earlier control turns as token IDs, including all generated machine states. Keep the previous checkpoint and its evidence separately.
-
-Grade greedy generations without a grammar or a supplied call token on fresh decision phrasings, held-out combinations of receipts and new informational questions. Require an exact C-VM trace and a complete TEST or CLOSE at each decision, plus direct answers on informational turns. Compare the previously recorded ordinary questions and reproduce the known failed retry. Report failures as well as passes.
-
-In two disposable Bantam workspaces, ask Qwen to fix paired boundary errors in small integer conversion functions. The model supplies the replacement text. Require a real model edit, a generated TEST, verified passing tests on the latest edit, and a generated CLOSE. To demonstrate recovery, at least one run must also contain a real failing test after a model edit followed by another model edit. Record all proposals, receipts, controller tokens and test exits. After the agent exits, grade the final source in a separate offline container against independently calculated values. The original Factory agent and the learned verification conversation both retain their own histories.
-
-After the initial Factory adapter stalled on both original tasks, a revised adapter passed the actual edit observation and failing test names to the editor. Its weights and handoff protocol stayed frozen. A third fixture exercises all 256 signed-byte conversions in both directions as a first-attempt check of this adapter. Score it separately from the two development tasks.

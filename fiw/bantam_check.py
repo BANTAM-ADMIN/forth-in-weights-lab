@@ -26,7 +26,7 @@ ENDS = "DRFL"
 
 
 class Rules:
-    """The rules as they are described in docs/results-bantam35.md."""
+    """The expected dispatcher rules."""
 
     def __init__(self, limit: int, build: int):
         self.limit, self.build = limit, build

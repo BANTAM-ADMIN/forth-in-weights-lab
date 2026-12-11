@@ -1,5 +1,0 @@
-{
-  "source": "experiments/self-invocation/spontaneous/calendar/leap.py",
-  "test": "test_leap.py",
-  "request": "Fix is_leap_year in leap.py for Gregorian calendars. It must return a boolean for every positive integer year. Century years are leap years only when divisible by 400."
-}

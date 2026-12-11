@@ -1,4 +1,4 @@
-"""hexaforth-64 as a circuit in Qwen3.5's own layer types.  Design: docs/design-forth64.md.
+"""hexaforth-64 as a circuit in Qwen3.5's own layer types.
 
     python -m fiw.forth64
 

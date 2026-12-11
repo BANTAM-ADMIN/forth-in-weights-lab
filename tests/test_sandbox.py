@@ -1,4 +1,4 @@
-"""The container must be the sandbox docs/design.md says it is."""
+"""Check the experiment container’s isolation settings."""
 import os
 import socket
 

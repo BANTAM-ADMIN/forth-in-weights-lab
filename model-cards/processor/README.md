@@ -8,7 +8,7 @@ tags:
 - research
 ---
 
-# Hexaforth-16 · a Forth computer in transformer weights
+# Forth in Weights · 16-bit processor
 
 A transformer that can boot a Forth kernel, compile a definition typed at its prompt, and execute it from its own running memory. The processor weights were calculated from a circuit using QwenFX. Programs enter through a boot record. The vocabulary encodes addresses, values and instruction boundaries.
 
@@ -35,4 +35,4 @@ A 64 × 32 fixed-point image. The Forth kernel compiled the drawing words into m
 
 2,844,955,264 parameters, bfloat16, hidden size 3,072, stock Transformers Qwen3.5 text architecture with a machine-token vocabulary. The export was built from the circuit with the QwenFX compiler at `6da5a8580835a657bad6e75ee770d3a24422e65a`. The model stores the memory pages and stack ranges implemented in `fiw/forth35.py`. Unsupported accesses and instruction combinations fall outside the demonstrated domain. This artifact is the processor. The language model that decides when to call its smaller Forth controller has a [separate GGUF](https://huggingface.co/DevParker/Forth-in-Weights-Qwen3-4B-GGUF).
 
-Hexaforth and its Forth kernel are by Wes Brown. The QwenFX compiler is by Divyansh Agrawal. The checkpoint contains calculated weights and uses the Qwen3.5 architecture. [Original machine](https://github.com/wbrown/hexaforth) · [Compiler](https://github.com/divagr18/QwenFX) · [Build and reproduce](https://github.com/BANTAM-ADMIN/forth-in-weights-lab)
+Wes Brown’s Hexaforth inspired the machine design and supplies the kernel source and C reference VM for the demonstrations. The QwenFX compiler is by Divyansh Agrawal. The checkpoint contains calculated weights and uses the Qwen3.5 architecture. [Upstream project](https://github.com/wbrown/hexaforth) · [Compiler](https://github.com/divagr18/QwenFX) · [Build and reproduce](https://github.com/BANTAM-ADMIN/forth-in-weights-lab)

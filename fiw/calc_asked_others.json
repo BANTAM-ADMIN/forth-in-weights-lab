@@ -1,5 +1,5 @@
 {
- "written_by": "Qwen3-4B and Phi-4-mini, before these operations existed: lines from their lists of sums the machine did not do that are one subtraction, even division or remainder of two whole numbers. Found by fixed rules (in docs/design-calc.md), answers worked out by the same code, read by hand.",
+ "written_by": "Qwen3-4B and Phi-4-mini, before these operations existed: lines from their lists of sums the machine did not do that are one subtraction, even division or remainder of two whole numbers. Found by fixed rules (in the calculator evaluation), answers worked out by the same code, read by hand.",
  "questions": [
   {
    "text": "What is the remainder when 47 is divided by 7?",

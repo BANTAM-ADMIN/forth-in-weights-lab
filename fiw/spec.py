@@ -1,4 +1,4 @@
-"""Cells and tokens of the hexaforth-16 machine as a trace.
+"""Cells and tokens of the 16-bit Forth machine as a trace.
 
 All machine state is one flat array of cells, each an unsigned 16-bit value.
 The trace is a sequence of writes ``ADDR a`` ``VAL v`` grouped into records

@@ -1,4 +1,4 @@
-"""Put the bounded hexaforth instruction decoder into a stock Qwen3 text model."""
+"""Put the bounded Forth instruction decoder into a stock Qwen3 text model."""
 
 import json
 import math

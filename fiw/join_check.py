@@ -5,8 +5,7 @@
 
 `phrasings`: every run was measured on 18 phrasings written by the same hand as the training
 ones.  Here the untouched Qwen3.5-4B is asked to reword each kind of question.  What it writes
-is filtered by fixed rules, then read by a person for meaning (docs/results-join.md says how
-many were dropped), and `python -m fiw.join measure --phrasings FILE` measures on them.
+is filtered by fixed rules, then read by a person for meaning, and `python -m fiw.join measure --phrasings FILE` measures on them.
 
 `ordinary`: the corrections change the language model.  On questions that are not arithmetic,
 asked the ordinary way, how often does it still say what the untouched model says?

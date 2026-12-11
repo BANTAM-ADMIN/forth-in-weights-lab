@@ -1,5 +1,0 @@
-{
-  "source": "experiments/self-invocation/retries/pages/pages.py",
-  "test": "test_pages.py",
-  "request": "Repair both functions in pages.py. Indices are nonnegative, page numbers are positive and widths are positive. page_of: For a zero-based item index, return its one-based page number. first_index: For a one-based page number, return the zero-based index of its first item. Work one function at a time and check each edit before moving on."
-}

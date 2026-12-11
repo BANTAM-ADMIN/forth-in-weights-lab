@@ -44,9 +44,9 @@ The client supplies the program, the event history and the question. The model s
 
 An extra Qwen3 block fetches one of eight instruction slots from the prompt and reads the latest flag write using attention. Its feed-forward weights implement the instruction transitions. Each generated state token carries the next instruction position and up to two Boolean stack values. A store can affect a later invocation when its original token history is retained. Four fitted output rows teach Qwen when to emit the call token and how to act on the verdict. On 12 held-out handoff questions asked under two receipt histories it produced the expected trace and command in 24/24 cases, and answered directly on 24/24 informational cases. Changing only the returned verdict reversed the next command in six of six interventions.
 
-These are paired, authored prompts in a two-command workspace protocol. Later coding experiments observed missed and premature calls. The first-token follow-up switches between separate checkpoints in a host wrapper. The Mandelbrot uses the project's separate [Hexaforth-16 processor](https://huggingface.co/DevParker/Forth-in-Weights-Hexaforth16).
+These are paired, authored prompts in a two-command workspace protocol. The Mandelbrot uses the project's separate [16-bit Forth processor](https://huggingface.co/DevParker/Forth-in-Weights-16bit).
 
-[Self-invocation trials](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/tree/main/experiments/self-invocation) · [Model builder](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/blob/main/experiments/llama-harness/build_model.py) · [Research record](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/blob/main/docs/WRITEUP.md)
+[Self-invocation trials](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/tree/main/experiments/self-invocation) · [Model builder](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/blob/main/experiments/llama-harness/build_model.py) · [How it works](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/blob/main/docs/WRITEUP.md)
 
 ## File and attribution
 
@@ -56,4 +56,4 @@ F16 GGUF. SHA-256 for `forth-self-invoking-4b-f16.gguf`:
 3d2b251329a98e64a32284cfd78a57df5a0d487ecb2fe0f386a326a61bf30dfe
 ```
 
-Derived from [Qwen/Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B), with added controller weights, vocabulary and fitted output rows. The original Qwen weights are distributed under Apache 2.0. The included LICENSE reproduces the upstream license. Hexaforth is by Wes Brown. The earlier full processor uses Divyansh Agrawal’s QwenFX compiler. This release includes the combined GGUF and its embedded tokenizer.
+Derived from [Qwen/Qwen3-4B](https://huggingface.co/Qwen/Qwen3-4B), with added controller weights, vocabulary and fitted output rows. The original Qwen weights are distributed under Apache 2.0. The included LICENSE reproduces the upstream license. This release includes the combined GGUF and its embedded tokenizer.

@@ -25,6 +25,6 @@ Qwen generates the call, the machine states, and the command in one reply. [Flip
 
 Watch a test fail, the Forth dispatcher select another edit, and Qwen repair the assembler. When the check passes, Forth selects finish. [Replay the coding session ↗](https://bantam-admin.github.io/forth-in-weights-lab/docs/forth-replay.html)
 
-[Run locally](REPRODUCE.md) · [Explore the hidden-state arithmetic experiment](docs/results-join.md) · [Read the research account](docs/WRITEUP.md)
+[Run locally](REPRODUCE.md) · [Explore the hidden-state arithmetic experiment](docs/results-join.md) · [How it works](docs/WRITEUP.md)
 
-Built on Wes Brown’s [Hexaforth](https://github.com/wbrown/hexaforth) and Divyansh Agrawal’s [QwenFX](https://github.com/divagr18/QwenFX) and [Qwenputer](https://github.com/divagr18/qwenputer). [Full credits](RESEARCH.md#built-on)
+[Credits and upstream projects](RESEARCH.md#built-on)

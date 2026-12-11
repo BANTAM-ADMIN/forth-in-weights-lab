@@ -3,7 +3,7 @@
     ./bantam.sh                                   # talk to it
     LM=<Qwen3.5-4B> MEM=28g ./run.sh --gpu python -m fiw.bantam35 --task all
 
-Bantam Factory (the user's own harness, in JavaScript) gives a model typed actions and
+Bantam Factory (a JavaScript agent harness) gives a model typed actions and
 checks each one.  This is a cut-down core of it for Qwen3.5-4B, with the same split as
 fiw/agent35.py: the rules in Forth on the machine in the weights, the text on the host.
 

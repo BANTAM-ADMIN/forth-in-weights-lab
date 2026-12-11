@@ -1,4 +1,4 @@
-"""A bounded hexaforth-16 target. The instruction encodings and execution semantics come from fiw."""
+"""A bounded 16-bit Forth target. The instruction encodings and execution semantics come from fiw."""
 
 from itertools import product
 
@@ -29,7 +29,7 @@ WORDS = {
 
 
 def assemble(source):
-    """Assemble a word body using 16-bit hexaforth literals, ALU ops and absolute branch targets."""
+    """Assemble a word body using 16-bit Forth literals, ALU ops and absolute branch targets."""
     terms = iter(source.lower().split())
     image, pending = [], []
     for word in terms:

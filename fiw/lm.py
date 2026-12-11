@@ -1,4 +1,4 @@
-"""A real language model says what the organ should compute.  Design: docs/design-lm.md.
+"""A real language model says what the organ should compute.
 
     python -m fiw.lm --seed 1
 

@@ -1,4 +1,4 @@
-"""hexaforth-16 as a circuit graph: the transformer's "program".
+"""16-bit Forth as a circuit graph: the transformer's "program".
 
 Every position runs the same circuit and outputs ``next``, the id of the next
 token.  As in qwenputer's CHIP-8 circuit, the work is in two halves:

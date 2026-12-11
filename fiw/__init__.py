@@ -1,4 +1,4 @@
-"""Forth in weights: hexaforth-16 compiled into a transformer."""
+"""Forth in weights: 16-bit Forth compiled into a transformer."""
 import os
 import sys
 
