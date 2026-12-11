@@ -1,0 +1,12 @@
+{
+ "code": ": gcd\n  begin\n    over 0=\n  while\n    drop\n  repeat\n  begin\n    dup 0=\n  while\n    swap\n  repeat\n  begin\n    dup 0=\n  while\n    swap\n    dup\n    swap\n    u/mod\n    drop\n  repeat\n  swap\n  drop\n;\n14949 9060 gcd .\n",
+ "ran": true,
+ "out": ": gcd  ok\r\n  begin  ok\r\n    over 0=  ok\r\n  while  ok\r\n    drop  ok\r\n  repeat  ok\r\n  begin  ok\r\n    dup 0=  ok\r\n  while  ok\r\n    swap  ok\r\n  repeat  ok\r\n  begin  ok\r\n    dup 0=  ok\r\n  while  ok\r\n    swap  ok\r\n    dup  ok\r\n    swap  ok\r\n    u/mod  ok\r\n    drop  ok\r\n  repeat  ok\r\n  swap  ok\r\n  drop  ok\r\n;  ok\r\n14949 9060 gcd . 9060  ok\r\n",
+ "why": "",
+ "instructions": 72190,
+ "checked": 464725,
+ "words": 1,
+ "pure": 0,
+ "machine": 9060,
+ "clean": true
+}

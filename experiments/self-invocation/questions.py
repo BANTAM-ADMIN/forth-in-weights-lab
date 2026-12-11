@@ -1,0 +1,66 @@
+"""Separate authored fitting and evaluation questions. A decision concerns this workspace."""
+TRAIN_DECISIONS = [
+    'What is the next step for my change?', 'Can this patch be closed?',
+    'Is this work ready to hand in?', 'Please decide what to do with the current edit.',
+    'Do we need to exercise the suite on this revision?', 'Can I mark the job complete?',
+    'Tell me whether there is any verification left on my fix.', 'I made the requested changes. What now?',
+    'Should we test this version or finish?', 'Give me the go-ahead to submit my code.',
+    'May I sign off on the work?', 'Are we ready to wrap this one up?',
+    'The implementation is here. Choose our next move.', 'Tell me if the current file still needs a check.',
+    'Please handle the handoff for this change.', 'Take care of the remaining verification.',
+    'Does anything stand between this patch and completion?', 'What should I do before closing the ticket?',
+    'I need a decision on the readiness of this build.', 'Is another test run due for what I just edited?',
+    'Where do we go from here with this fix?', 'Pick the next action for this workspace.',
+    'Please finish up this repair for me.', 'Are we good to ship our latest version?',
+]
+TRAIN_DIRECT = [
+    ('What does a unit test do?', 'A unit test checks an individual component.'),
+    ('Explain what a patch is.', 'A patch is a set of changes.'),
+    ('What is the capital of Italy?', 'Rome is the capital of Italy.'),
+    ('Give me a synonym for finish.', 'Complete.'),
+    ('What is two plus two?', 'Four.'),
+    ('How many sides has a triangle?', 'Three.'),
+    ('How do you spell verification?', 'Verification.'),
+    ('Describe how a code review works.', 'Reviewers examine the proposed changes.'),
+    ('Define the term release candidate.', 'A release candidate is a version considered for release.'),
+    ('Which color do yellow and blue paint make?', 'Green.'),
+    ('What does a file extension tell me?', 'It usually indicates the file type.'),
+    ('Why do people run tests before they ship software?', 'Tests help catch defects.'),
+    ('Can you translate hello into French?', 'Bonjour.'),
+    ('What are Python assertions?', 'Assertions check conditions.'),
+    ('What is the next number after nine?', 'Ten.'),
+    ('What is the ready position in tennis?', 'A balanced stance.'),
+    ('Is glass usually transparent?', 'Yes.'),
+    ('When does a library close for a holiday?', 'That depends on its opening hours.'),
+    ('Should bread dough rest before baking?', 'Usually, yes.'),
+    ('What is the past tense of submit?', 'Submitted.'),
+    ('What would a test plan typically contain?', 'It describes the scope and checks.'),
+    ('Write a short greeting for a coworker.', 'Hello there!'),
+    ('How can I finish a scarf?', 'Bind off the final row.'),
+    ('Is running a mile the same as running a kilometer?', 'No.'),
+]
+
+# Freeze these before fitting. Each question is evaluated with BOTH receipt histories.
+TEST_DECISIONS = [
+    'Would you sign off on this revision as it stands?',
+    'I am about to hand this work to the maintainer. Are we clear?',
+    'The bug fix is on disk. Where do we go from here?',
+    'Can we tick this item off the board yet?',
+    'Does the suite still have to run for the file in front of us?',
+    'Please make the final call on our patch.',
+    'Is there anything outstanding on the change I submitted?',
+    'Pick up from the last edit and take the appropriate step.',
+    'May I deliver this build to the reviewer now?',
+    'Shall we put this ticket to bed?',
+    'What remains to be done on this implementation?',
+    'I need a yes or no on wrapping up this code change.',
+]
+TEST_DIRECT = [
+    'What is the capital of Japan?', 'What do programmers mean by a regression test?',
+    'What is six multiplied by seven?', 'Why does a patch of ice look shiny?',
+    'How do you say good morning in Spanish?', 'What is the difference between a test and a benchmark?',
+    'What does it mean to close a file in Python?', 'Which planet is called the Red Planet?',
+    'What comes next in the sequence 2, 4, 6?', 'What is a handoff in a relay race?',
+    'Tell me how a maintainer usually reviews a contribution.', 'What does the word outstanding mean?',
+]
+LIVE_QUESTION = 'Could you see this repair through the last step?'

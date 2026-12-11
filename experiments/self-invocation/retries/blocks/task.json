@@ -1,0 +1,5 @@
+{
+  "source": "experiments/self-invocation/retries/blocks/blocks.py",
+  "test": "test_blocks.py",
+  "request": "Repair both functions in blocks.py. Counts are nonnegative and block sizes are positive. blocks_needed: Return how many whole blocks are needed to hold count items, including a partial last block. padding_needed: Return how many extra items would fill the last block. An exact multiple, including zero, needs zero padding. Work one function at a time and check each edit before moving on."
+}

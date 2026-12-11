@@ -1,0 +1,635 @@
+{
+ "written_by": "Qwen3-4B, untouched, asked for single subtractions, even divisions and remainders of two whole numbers below 1000 (out/calc/fresh.py). Lines kept and answers worked out by fixed rules only; not read line by line. Written before the third round was trained and not looked at until it was measured.",
+ "questions": [
+  {
+   "text": "How much is 456 minus 234?",
+   "op": "sub",
+   "n": 456,
+   "x": 234,
+   "answer": 222
+  },
+  {
+   "text": "If you take 321 away from 654, what's left?",
+   "op": "sub",
+   "n": 654,
+   "x": 321,
+   "answer": 333
+  },
+  {
+   "text": "What's 987 minus 123?",
+   "op": "sub",
+   "n": 987,
+   "x": 123,
+   "answer": 864
+  },
+  {
+   "text": "How many are left if you subtract 156 from 289?",
+   "op": "sub",
+   "n": 289,
+   "x": 156,
+   "answer": 133
+  },
+  {
+   "text": "What's 500 minus 345?",
+   "op": "sub",
+   "n": 500,
+   "x": 345,
+   "answer": 155
+  },
+  {
+   "text": "What's the result of 876 minus 453?",
+   "op": "sub",
+   "n": 876,
+   "x": 453,
+   "answer": 423
+  },
+  {
+   "text": "What's 234 minus 102?",
+   "op": "sub",
+   "n": 234,
+   "x": 102,
+   "answer": 132
+  },
+  {
+   "text": "How much is 678 minus 345?",
+   "op": "sub",
+   "n": 678,
+   "x": 345,
+   "answer": 333
+  },
+  {
+   "text": "What's 900 minus 567?",
+   "op": "sub",
+   "n": 900,
+   "x": 567,
+   "answer": 333
+  },
+  {
+   "text": "What's 123 minus 45?",
+   "op": "sub",
+   "n": 123,
+   "x": 45,
+   "answer": 78
+  },
+  {
+   "text": "What's 789 minus 678?",
+   "op": "sub",
+   "n": 789,
+   "x": 678,
+   "answer": 111
+  },
+  {
+   "text": "What's 456 minus 234?",
+   "op": "sub",
+   "n": 456,
+   "x": 234,
+   "answer": 222
+  },
+  {
+   "text": "How much is 345 minus 123?",
+   "op": "sub",
+   "n": 345,
+   "x": 123,
+   "answer": 222
+  },
+  {
+   "text": "What's 890 minus 765?",
+   "op": "sub",
+   "n": 890,
+   "x": 765,
+   "answer": 125
+  },
+  {
+   "text": "What's 200 minus 100?",
+   "op": "sub",
+   "n": 200,
+   "x": 100,
+   "answer": 100
+  },
+  {
+   "text": "What's 567 minus 321?",
+   "op": "sub",
+   "n": 567,
+   "x": 321,
+   "answer": 246
+  },
+  {
+   "text": "What's 987 minus 876?",
+   "op": "sub",
+   "n": 987,
+   "x": 876,
+   "answer": 111
+  },
+  {
+   "text": "What's 654 minus 432?",
+   "op": "sub",
+   "n": 654,
+   "x": 432,
+   "answer": 222
+  },
+  {
+   "text": "How much is 789 minus 654?",
+   "op": "sub",
+   "n": 789,
+   "x": 654,
+   "answer": 135
+  },
+  {
+   "text": "What's 321 minus 102?",
+   "op": "sub",
+   "n": 321,
+   "x": 102,
+   "answer": 219
+  },
+  {
+   "text": "What's 456 minus 321?",
+   "op": "sub",
+   "n": 456,
+   "x": 321,
+   "answer": 135
+  },
+  {
+   "text": "What's 890 minus 567?",
+   "op": "sub",
+   "n": 890,
+   "x": 567,
+   "answer": 323
+  },
+  {
+   "text": "What's 765 minus 432?",
+   "op": "sub",
+   "n": 765,
+   "x": 432,
+   "answer": 333
+  },
+  {
+   "text": "How much is 654 minus 234?",
+   "op": "sub",
+   "n": 654,
+   "x": 234,
+   "answer": 420
+  },
+  {
+   "text": "What's 987 minus 765?",
+   "op": "sub",
+   "n": 987,
+   "x": 765,
+   "answer": 222
+  },
+  {
+   "text": "What's 567 minus 234?",
+   "op": "sub",
+   "n": 567,
+   "x": 234,
+   "answer": 333
+  },
+  {
+   "text": "What's 890 minus 678?",
+   "op": "sub",
+   "n": 890,
+   "x": 678,
+   "answer": 212
+  },
+  {
+   "text": "What's 456 minus 123?",
+   "op": "sub",
+   "n": 456,
+   "x": 123,
+   "answer": 333
+  },
+  {
+   "text": "If I subtract 123 from 567, what do I get?",
+   "op": "sub",
+   "n": 567,
+   "x": 123,
+   "answer": 444
+  },
+  {
+   "text": "What's 987 minus 654?",
+   "op": "sub",
+   "n": 987,
+   "x": 654,
+   "answer": 333
+  },
+  {
+   "text": "If I take 567 away from 890, what's left?",
+   "op": "sub",
+   "n": 890,
+   "x": 567,
+   "answer": 323
+  },
+  {
+   "text": "How much is 789 minus 456?",
+   "op": "sub",
+   "n": 789,
+   "x": 456,
+   "answer": 333
+  },
+  {
+   "text": "What's 987 minus 564?",
+   "op": "sub",
+   "n": 987,
+   "x": 564,
+   "answer": 423
+  },
+  {
+   "text": "How much is 678 minus 321?",
+   "op": "sub",
+   "n": 678,
+   "x": 321,
+   "answer": 357
+  },
+  {
+   "text": "If I subtract 234 from 678, what's the answer?",
+   "op": "sub",
+   "n": 678,
+   "x": 234,
+   "answer": 444
+  },
+  {
+   "text": "How much is 789 minus 564?",
+   "op": "sub",
+   "n": 789,
+   "x": 564,
+   "answer": 225
+  },
+  {
+   "text": "What's 890 minus 456?",
+   "op": "sub",
+   "n": 890,
+   "x": 456,
+   "answer": 434
+  },
+  {
+   "text": "What's 987 minus 678?",
+   "op": "sub",
+   "n": 987,
+   "x": 678,
+   "answer": 309
+  },
+  {
+   "text": "If I take 123 away from 456, what's left?",
+   "op": "sub",
+   "n": 456,
+   "x": 123,
+   "answer": 333
+  },
+  {
+   "text": "What's 567 minus 345?",
+   "op": "sub",
+   "n": 567,
+   "x": 345,
+   "answer": 222
+  },
+  {
+   "text": "What's 678 minus 456?",
+   "op": "sub",
+   "n": 678,
+   "x": 456,
+   "answer": 222
+  },
+  {
+   "text": "How much is 890 minus 564?",
+   "op": "sub",
+   "n": 890,
+   "x": 564,
+   "answer": 326
+  },
+  {
+   "text": "If I subtract 123 from 345, what do I get?",
+   "op": "sub",
+   "n": 345,
+   "x": 123,
+   "answer": 222
+  },
+  {
+   "text": "How much is 678 minus 234?",
+   "op": "sub",
+   "n": 678,
+   "x": 234,
+   "answer": 444
+  },
+  {
+   "text": "How much is 456 minus 237?",
+   "op": "sub",
+   "n": 456,
+   "x": 237,
+   "answer": 219
+  },
+  {
+   "text": "How much is 567 minus 321?",
+   "op": "sub",
+   "n": 567,
+   "x": 321,
+   "answer": 246
+  },
+  {
+   "text": "How much is 987 minus 654?",
+   "op": "sub",
+   "n": 987,
+   "x": 654,
+   "answer": 333
+  },
+  {
+   "text": "How much is 789 minus 345?",
+   "op": "sub",
+   "n": 789,
+   "x": 345,
+   "answer": 444
+  },
+  {
+   "text": "How much is 345 minus 234?",
+   "op": "sub",
+   "n": 345,
+   "x": 234,
+   "answer": 111
+  },
+  {
+   "text": "How much is 456 minus 321?",
+   "op": "sub",
+   "n": 456,
+   "x": 321,
+   "answer": 135
+  },
+  {
+   "text": "How much is 345 minus 210?",
+   "op": "sub",
+   "n": 345,
+   "x": 210,
+   "answer": 135
+  },
+  {
+   "text": "Subtract 765 from 890.",
+   "op": "sub",
+   "n": 890,
+   "x": 765,
+   "answer": 125
+  },
+  {
+   "text": "How much is 678 minus 459?",
+   "op": "sub",
+   "n": 678,
+   "x": 459,
+   "answer": 219
+  },
+  {
+   "text": "Subtract 345 from 789.",
+   "op": "sub",
+   "n": 789,
+   "x": 345,
+   "answer": 444
+  },
+  {
+   "text": "How much is 789 minus 561?",
+   "op": "sub",
+   "n": 789,
+   "x": 561,
+   "answer": 228
+  },
+  {
+   "text": "Subtract 234 from 654.",
+   "op": "sub",
+   "n": 654,
+   "x": 234,
+   "answer": 420
+  },
+  {
+   "text": "Subtract 567 from 890.",
+   "op": "sub",
+   "n": 890,
+   "x": 567,
+   "answer": 323
+  },
+  {
+   "text": "How much is 234 minus 123?",
+   "op": "sub",
+   "n": 234,
+   "x": 123,
+   "answer": 111
+  },
+  {
+   "text": "Subtract 345 from 678.",
+   "op": "sub",
+   "n": 678,
+   "x": 345,
+   "answer": 333
+  },
+  {
+   "text": "What is 45 minus 23?",
+   "op": "sub",
+   "n": 45,
+   "x": 23,
+   "answer": 22
+  },
+  {
+   "text": "Subtract 34 from 67.",
+   "op": "sub",
+   "n": 67,
+   "x": 34,
+   "answer": 33
+  },
+  {
+   "text": "If you take 72 away from 143, what do you get?",
+   "op": "sub",
+   "n": 143,
+   "x": 72,
+   "answer": 71
+  },
+  {
+   "text": "How much is 500 minus 378?",
+   "op": "sub",
+   "n": 500,
+   "x": 378,
+   "answer": 122
+  },
+  {
+   "text": "What is 98 minus 45?",
+   "op": "sub",
+   "n": 98,
+   "x": 45,
+   "answer": 53
+  },
+  {
+   "text": "Subtract 12 from 25.",
+   "op": "sub",
+   "n": 25,
+   "x": 12,
+   "answer": 13
+  },
+  {
+   "text": "What is 17 minus 9?",
+   "op": "sub",
+   "n": 17,
+   "x": 9,
+   "answer": 8
+  },
+  {
+   "text": "How much is 23 minus 15?",
+   "op": "sub",
+   "n": 23,
+   "x": 15,
+   "answer": 8
+  },
+  {
+   "text": "What is 67 minus 50?",
+   "op": "sub",
+   "n": 67,
+   "x": 50,
+   "answer": 17
+  },
+  {
+   "text": "How much is 100 minus 85?",
+   "op": "sub",
+   "n": 100,
+   "x": 85,
+   "answer": 15
+  },
+  {
+   "text": "What is 123 minus 98?",
+   "op": "sub",
+   "n": 123,
+   "x": 98,
+   "answer": 25
+  },
+  {
+   "text": "How much is 200 minus 170?",
+   "op": "sub",
+   "n": 200,
+   "x": 170,
+   "answer": 30
+  },
+  {
+   "text": "What is 250 minus 220?",
+   "op": "sub",
+   "n": 250,
+   "x": 220,
+   "answer": 30
+  },
+  {
+   "text": "How much is 350 minus 320?",
+   "op": "sub",
+   "n": 350,
+   "x": 320,
+   "answer": 30
+  },
+  {
+   "text": "What is 400 minus 370?",
+   "op": "sub",
+   "n": 400,
+   "x": 370,
+   "answer": 30
+  },
+  {
+   "text": "How much is 500 minus 470?",
+   "op": "sub",
+   "n": 500,
+   "x": 470,
+   "answer": 30
+  },
+  {
+   "text": "What is 550 minus 520?",
+   "op": "sub",
+   "n": 550,
+   "x": 520,
+   "answer": 30
+  },
+  {
+   "text": "How much is 650 minus 620?",
+   "op": "sub",
+   "n": 650,
+   "x": 620,
+   "answer": 30
+  },
+  {
+   "text": "What is 700 minus 670?",
+   "op": "sub",
+   "n": 700,
+   "x": 670,
+   "answer": 30
+  },
+  {
+   "text": "How much is 800 minus 770?",
+   "op": "sub",
+   "n": 800,
+   "x": 770,
+   "answer": 30
+  },
+  {
+   "text": "What is 850 minus 820?",
+   "op": "sub",
+   "n": 850,
+   "x": 820,
+   "answer": 30
+  },
+  {
+   "text": "How much is 890 minus 456?",
+   "op": "sub",
+   "n": 890,
+   "x": 456,
+   "answer": 434
+  },
+  {
+   "text": "What's the result of 567 minus 324?",
+   "op": "sub",
+   "n": 567,
+   "x": 324,
+   "answer": 243
+  },
+  {
+   "text": "How much is 765 minus 234?",
+   "op": "sub",
+   "n": 765,
+   "x": 234,
+   "answer": 531
+  },
+  {
+   "text": "How much is 321 minus 156?",
+   "op": "sub",
+   "n": 321,
+   "x": 156,
+   "answer": 165
+  },
+  {
+   "text": "What is 678 minus 459?",
+   "op": "sub",
+   "n": 678,
+   "x": 459,
+   "answer": 219
+  },
+  {
+   "text": "How much is 567 minus 324?",
+   "op": "sub",
+   "n": 567,
+   "x": 324,
+   "answer": 243
+  },
+  {
+   "text": "How much is 234 minus 156?",
+   "op": "sub",
+   "n": 234,
+   "x": 156,
+   "answer": 78
+  },
+  {
+   "text": "What is 765 minus 543?",
+   "op": "sub",
+   "n": 765,
+   "x": 543,
+   "answer": 222
+  },
+  {
+   "text": "What is 678 minus 321?",
+   "op": "sub",
+   "n": 678,
+   "x": 321,
+   "answer": 357
+  },
+  {
+   "text": "What is 765 minus 459?",
+   "op": "sub",
+   "n": 765,
+   "x": 459,
+   "answer": 306
+  }
+ ]
+}

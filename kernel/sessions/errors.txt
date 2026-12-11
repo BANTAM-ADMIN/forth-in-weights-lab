@@ -1,0 +1,5 @@
+foo
+5 .
+: sq ( n -- n ) dup * ;
+: sq dup * ;
+7 sq .

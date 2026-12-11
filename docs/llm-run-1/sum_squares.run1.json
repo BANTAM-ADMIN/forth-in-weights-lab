@@ -1,0 +1,12 @@
+{
+ "code": "variable s\n: sqsum 0 s ! 1+ 1 do i i * s +! loop s @ ;\n37 sqsum .\n",
+ "ran": true,
+ "out": "variable s  ok\r\n: sqsum 0 s ! 1+ 1 do i i * s +! loop s @ ;  ok\r\n37 sqsum . 17575  ok\r\n",
+ "why": "",
+ "instructions": 37980,
+ "checked": 240855,
+ "words": 2,
+ "pure": 1,
+ "machine": 17575,
+ "clean": true
+}

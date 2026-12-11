@@ -1,0 +1,6 @@
+{
+  "source": "experiments/self-invocation/first-token/tiles/tiles.py",
+  "test": "test_tiles.py",
+  "request": "Fix offset and position in tiles.py for a zero-based row-major grid. offset takes a row, column and positive grid width and returns the flat index. position takes an index and width and returns its (row, column) tuple.",
+  "restore_after_first_pass": true
+}

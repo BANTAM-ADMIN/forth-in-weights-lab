@@ -1,0 +1,155 @@
+{
+ "rows": [
+  {
+   "task": "sum_squares",
+   "want": 17575,
+   "direct": 17575,
+   "machine": 17575,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 195197,
+   "words": 15,
+   "pure": 8
+  },
+  {
+   "task": "fib",
+   "want": 17711,
+   "direct": 17711,
+   "machine": 17711,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 210621,
+   "words": 17,
+   "pure": 10
+  },
+  {
+   "task": "gcd",
+   "want": 453,
+   "direct": 453,
+   "machine": 453,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 248199,
+   "words": 13,
+   "pure": 5
+  },
+  {
+   "task": "multiples",
+   "want": 18966,
+   "direct": 18966,
+   "machine": 18966,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 509705,
+   "words": 15,
+   "pure": 8
+  },
+  {
+   "task": "collatz",
+   "want": 118,
+   "direct": 118,
+   "machine": 118,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 310789,
+   "words": 14,
+   "pure": 7
+  },
+  {
+   "task": "primes",
+   "want": 78,
+   "direct": 67,
+   "machine": 78,
+   "attempts": 2,
+   "clean": true,
+   "checked": 0,
+   "instructions": 860871,
+   "words": 20,
+   "pure": 12
+  },
+  {
+   "task": "digits",
+   "want": 49,
+   "direct": 49,
+   "machine": 49,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 419250,
+   "words": 16,
+   "pure": 7
+  },
+  {
+   "task": "modpow",
+   "want": 353,
+   "direct": 353,
+   "machine": 353,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 324741,
+   "words": 13,
+   "pure": 5
+  },
+  {
+   "task": "bits",
+   "want": 84,
+   "direct": 84,
+   "machine": 84,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 345557,
+   "words": 17,
+   "pure": 10
+  },
+  {
+   "task": "divisors",
+   "want": 64,
+   "direct": 64,
+   "machine": 64,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 3743991,
+   "words": 15,
+   "pure": 8
+  },
+  {
+   "task": "triangular",
+   "want": 19900,
+   "direct": 19900,
+   "machine": 19900,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 195341,
+   "words": 14,
+   "pure": 7
+  },
+  {
+   "task": "product_mod",
+   "want": 6306,
+   "direct": 6306,
+   "machine": 6306,
+   "attempts": 1,
+   "clean": true,
+   "checked": 0,
+   "instructions": 196027,
+   "words": 18,
+   "pure": 11
+  }
+ ],
+ "right": {
+  "direct": 11,
+  "machine": 12
+ },
+ "tasks": 12,
+ "first_clean": 11,
+ "clean": 12
+}

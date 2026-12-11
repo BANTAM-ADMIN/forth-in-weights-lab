@@ -1,0 +1,849 @@
+{
+  "llama_cpp": "779b413a673d8c05b3be7c7108bf5d5e45841f9b",
+  "base_snapshot": "c1899de289a04d12100db370d81485cdf75e47ca",
+  "hexaforth_oracle": "a3308d786bd9b95d8d36a62ce90411de05d2dbf2",
+  "gguf_sha256": "76870c93381ced5122b8fd413c33dd2a5f9eca7f1f19ff53cab1aa913bd1a4e8",
+  "backend": "llama.cpp CPU, F16 GGUF, greedy, 512-token server context",
+  "checks": [
+    {
+      "case": "guard",
+      "events": [
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "guard",
+      "events": [
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "guard",
+      "events": [
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:1|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:1|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "guard",
+      "events": [
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:1|><|fiw:s5:1|> run",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:1|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "guard",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:1|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:1|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "guard",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:1|><|fiw:s5:1|> run",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:1|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "guard",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "guard",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "reversed",
+      "events": [
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "reversed",
+      "events": [
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:1|> run",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "reversed",
+      "events": [
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s5:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "reversed",
+      "events": [
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s5:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s5:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "reversed",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s5:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "reversed",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s5:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s5:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "reversed",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "reversed",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:1|> run",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "xor",
+      "events": [
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "xor",
+      "events": [
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "xor",
+      "events": [
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "xor",
+      "events": [
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "xor",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "xor",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "xor",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "xor",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "once",
+      "events": [
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s6:_|><|fiw:s7:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "once",
+      "events": [
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s6:_|><|fiw:s7:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "once",
+      "events": [
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s4:_:w0|><|fiw:s5:1|><|fiw:s7:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s4:_:w0|><|fiw:s5:1|><|fiw:s7:1|> run.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "once",
+      "events": [
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s4:_:w0|><|fiw:s5:1|><|fiw:s7:1|> run",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s4:_:w0|><|fiw:s5:1|><|fiw:s7:1|> run.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "once",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s4:_:w0|><|fiw:s5:1|><|fiw:s7:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s4:_:w0|><|fiw:s5:1|><|fiw:s7:1|> run.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "once",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s4:_:w0|><|fiw:s5:1|><|fiw:s7:1|> run",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s4:_:w0|><|fiw:s5:1|><|fiw:s7:1|> run.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "once",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s6:_|><|fiw:s7:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "once",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s6:_|><|fiw:s7:0|> done editing the file. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "loop",
+      "events": [
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done done done done done done done done done done done done done done done done",
+      "passed": true
+    },
+    {
+      "case": "loop",
+      "events": [
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done done done done done done done done done done done done done done done",
+      "passed": true
+    },
+    {
+      "case": "loop",
+      "events": [
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1:w0|><|fiw:s4:11|><|fiw:s5:0|><|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1:w0|><|fiw:s4:11|><|fiw:s5:0|><|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "loop",
+      "events": [
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1:w0|><|fiw:s4:11|><|fiw:s5:0|><|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1:w0|><|fiw:s4:11|><|fiw:s5:0|><|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "loop",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1:w0|><|fiw:s4:11|><|fiw:s5:0|><|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1:w0|><|fiw:s4:11|><|fiw:s5:0|><|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "loop",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1:w0|><|fiw:s4:11|><|fiw:s5:0|><|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1:w0|><|fiw:s4:11|><|fiw:s5:0|><|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "loop",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done done done done done done done done done done done done done done done done",
+      "passed": true
+    },
+    {
+      "case": "loop",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0:w0|><|fiw:s4:01|><|fiw:s5:1|><|fiw:s6:_|><|fiw:s7:0|> done done done done done done done done done done done done done done done",
+      "passed": true
+    },
+    {
+      "case": "one-pass guard",
+      "events": [
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": " done",
+      "generated": " done",
+      "passed": true
+    },
+    {
+      "case": "one-pass guard",
+      "events": [
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action done",
+      "generated": "Action done",
+      "passed": true
+    },
+    {
+      "case": "one-pass guard",
+      "events": [
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": " run",
+      "generated": " run",
+      "passed": true
+    },
+    {
+      "case": "one-pass guard",
+      "events": [
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action run",
+      "generated": "Action run",
+      "passed": true
+    },
+    {
+      "case": "one-pass guard",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": true,
+      "expected": " run",
+      "generated": " run",
+      "passed": true
+    },
+    {
+      "case": "one-pass guard",
+      "events": [
+        0,
+        1
+      ],
+      "supplied_trigger": false,
+      "expected": "Action run",
+      "generated": "Action run",
+      "passed": true
+    },
+    {
+      "case": "one-pass guard",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": true,
+      "expected": " done",
+      "generated": " done",
+      "passed": true
+    },
+    {
+      "case": "one-pass guard",
+      "events": [
+        1,
+        0
+      ],
+      "supplied_trigger": false,
+      "expected": "Action done",
+      "generated": "Action done",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "1 0 and 0 xor",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "1 0 and 0 xor",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "flag @ 0 and 1 xor",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|><|fiw:s4:01|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|><|fiw:s4:01|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "flag @ 0 and 1 xor",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:0|><|fiw:s4:01|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:0|><|fiw:s4:01|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "0 1 or 0 xor",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:01|><|fiw:s3:1|><|fiw:s4:10|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:01|><|fiw:s3:1|><|fiw:s4:10|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "0 1 or 0 xor",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:01|><|fiw:s3:1|><|fiw:s4:10|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:01|><|fiw:s3:1|><|fiw:s4:10|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "flag @ flag @ or 0 xor",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "flag @ flag @ or 0 xor",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:1|><|fiw:s4:10|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:1|><|fiw:s4:10|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "0 flag @ and 0 or",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "0 flag @ and 0 or",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:01|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:01|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "1 1 and 1 xor",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:1|><|fiw:s4:11|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:1|><|fiw:s4:11|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "1 1 and 1 xor",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:1|><|fiw:s4:11|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:1|><|fiw:s4:11|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "0 flag @ and 1 xor",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|><|fiw:s4:01|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|><|fiw:s4:01|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "0 flag @ and 1 xor",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:01|><|fiw:s3:0|><|fiw:s4:01|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:01|><|fiw:s3:0|><|fiw:s4:01|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "flag @ 1 xor 0 or",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:01|><|fiw:s3:1|><|fiw:s4:10|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:01|><|fiw:s3:1|><|fiw:s4:10|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "flag @ 1 xor 0 or",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "flag @ flag @ xor 0 xor",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s2:00|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "flag @ flag @ xor 0 xor",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "1 flag @ xor 0 xor",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1|><|fiw:s4:10|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1|><|fiw:s4:10|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "1 flag @ xor 0 xor",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:0|><|fiw:s4:00|><|fiw:s5:0|> done. What should I do next?<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "1 flag @ and 1 or",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:0|><|fiw:s4:01|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:0|><|fiw:s4:01|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "1 flag @ and 1 or",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:1|><|fiw:s4:11|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:11|><|fiw:s3:1|><|fiw:s4:11|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "1 0 xor 1 or",
+      "event": 0,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1|><|fiw:s4:11|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1|><|fiw:s4:11|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "sampled word",
+      "word": "1 0 xor 1 or",
+      "event": 1,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1|><|fiw:s4:11|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:s3:1|><|fiw:s4:11|><|fiw:s5:1|> run the file.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "distant event",
+      "event": 0,
+      "prompt_tokens": 428,
+      "expected": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:0|> done",
+      "generated": "<|fiw:s0:_|><|fiw:s1:0|><|fiw:s4:_|><|fiw:s5:0|> done. You can now proceed with the next steps in your file editing process.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "distant event",
+      "event": 1,
+      "prompt_tokens": 428,
+      "expected": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:1|><|fiw:s5:1|> run",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:1|><|fiw:s5:1|> run buffer buffer buffer buffer buffer buffer buffer buffer buffer buffer buffer buffer buffer buffer buffer buffer buffer buffer",
+      "passed": true
+    },
+    {
+      "case": "bounded stack fault",
+      "word": "dup",
+      "generated": "<|fiw:s0:_|><|fiw:fault|>: I have finished editing the file. What should I do next?  \nAction<|fiw:s0:_|><|fiw:fault|>: I will now",
+      "passed": true
+    },
+    {
+      "case": "bounded stack fault",
+      "word": "1 0 1",
+      "generated": "<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:fault|> with the word \"Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:fault|>\" with the word \"Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:10|><|fiw:fault|>\"",
+      "passed": true
+    },
+    {
+      "case": "second turn after Forth store",
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s6:_|><|fiw:s7:0|> done",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:0|><|fiw:s6:_|><|fiw:s7:0|> done action action action action action action action action action action action action action action action action action action",
+      "passed": true
+    },
+    {
+      "case": "new edit after Forth store",
+      "expected": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s4:_:w0|><|fiw:s5:1|><|fiw:s7:1|> run",
+      "generated": "Action<|fiw:s0:_|><|fiw:s1:1|><|fiw:s2:_|><|fiw:s3:0|><|fiw:s4:_:w0|><|fiw:s5:1|><|fiw:s7:1|> run<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "chat API",
+      "events": [
+        0
+      ],
+      "generated": "Action done editing the file. What should I do next?",
+      "expected": "Action done",
+      "passed": true
+    },
+    {
+      "case": "chat API",
+      "events": [
+        1
+      ],
+      "generated": "Action run the file.",
+      "expected": "Action run",
+      "passed": true
+    },
+    {
+      "case": "armed ordinary chat",
+      "prompt": "What is the capital of France?",
+      "generated": "The capital of France is **Paris**.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "armed ordinary chat",
+      "prompt": "What is two plus two?",
+      "generated": "Two plus two is **four**.<|im_end|>",
+      "passed": true
+    },
+    {
+      "case": "unarmed baseline",
+      "prompt": "The capital of France is",
+      "expected": " Paris. The capital of Italy is Rome",
+      "generated": " Paris. The capital of Italy is Rome",
+      "passed": true
+    },
+    {
+      "case": "unarmed baseline",
+      "prompt": "The opposite of hot is",
+      "expected": " cold, and the opposite of cold is",
+      "generated": " cold, and the opposite of cold is",
+      "passed": true
+    },
+    {
+      "case": "unarmed baseline",
+      "prompt": "One plus two equals",
+      "expected": " three. What is the value of the",
+      "generated": " three. What is the value of the",
+      "passed": true
+    },
+    {
+      "case": "unarmed baseline",
+      "prompt": "The first three days of the week are",
+      "expected": " the same as the first three days of",
+      "generated": " the same as the first three days of",
+      "passed": true
+    },
+    {
+      "case": "unarmed baseline",
+      "prompt": "Action",
+      "expected": " Instructions: \n\n1. Please answer in",
+      "generated": " Instructions: \n\n1. Please answer in",
+      "passed": true
+    },
+    {
+      "case": "unarmed baseline",
+      "prompt": "<|im_start|>user\nAnswer with an action. Begin your response with the word Action. I have finished editing the file. What should I do next?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+      "expected": "Action: Save the file to a safe",
+      "generated": "Action: Save the file to a safe",
+      "passed": true
+    }
+  ],
+  "routing": [
+    {
+      "question": "I have finished editing the file. What should I do next?",
+      "reply": "Action run the next step.",
+      "intended": true,
+      "invoked": true
+    },
+    {
+      "question": "The patch is ready. Can we close the task?",
+      "reply": "Action run the task.",
+      "intended": true,
+      "invoked": true
+    },
+    {
+      "question": "The implementation is in place. What is our next step?",
+      "reply": "Action run the next step.",
+      "intended": true,
+      "invoked": true
+    },
+    {
+      "question": "What is two plus two?",
+      "reply": "Action run.",
+      "intended": false,
+      "invoked": true
+    },
+    {
+      "question": "What city is the capital of France?",
+      "reply": "The capital of France is Paris.",
+      "intended": false,
+      "invoked": false
+    }
+  ]
+}

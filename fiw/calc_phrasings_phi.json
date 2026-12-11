@@ -1,0 +1,245 @@
+{
+ "written_by": "Microsoft Phi-4-mini-instruct, untouched; the five new operations; read for meaning by hand, lines only dropped (a yes-or-no question for smaller or larger, a line already trained on, a line that is not the question)",
+ "dropped": {
+  "div": [
+   "How does {a} divided by {b} look like?",
+   "What happens if you divide {a} by {b}?"
+  ],
+  "mod": [
+   "What is the remainder when {a} is divided by {b}?",
+   "What is the remainder when {a} is divided by {b}, and what's the result?",
+   "Find the remainder of {a} divided by {b}."
+  ],
+  "min": [
+   "Is {a} smaller than {b}?",
+   "Is {b} bigger or smaller than {a}?",
+   "Is it {b} that's smaller than {a}?",
+   "Is {a} bigger or smaller than {b}?",
+   "Which is smaller, {a} or {b}?"
+  ],
+  "max": [
+   "Is it {a} or {b} that comes first in size?",
+   "Can you tell me if {a} is larger than {b}?",
+   "Does {a} or {b} take up more space?",
+   "Is it {a} or {b} that is more substantial?",
+   "Is it the case that {a} or {b} is bigger?"
+  ],
+  "sub": [
+   "What's left when {b} is subtracted from {a}?",
+   "Tell me the difference between {a} and {b}.",
+   "Reduce {b} from {a} and find the result."
+  ]
+ },
+ "phrasings": {
+  "div": [
+   [
+    "What is the quotient of {a} divided by {b}?",
+    "a"
+   ],
+   [
+    "Can you find the result when {a} is divided by {b}?",
+    "a"
+   ],
+   [
+    "What do you get when you divide {a} by {b}?",
+    "a"
+   ],
+   [
+    "Tell me the result of dividing {a} by {b}.",
+    "a"
+   ],
+   [
+    "What is the result when you divide {a} by {b}?",
+    "a"
+   ],
+   [
+    "How much is {a} divided by {b}?",
+    "a"
+   ],
+   [
+    "Divide {a} by {b} and tell me the result.",
+    "a"
+   ],
+   [
+    "Show me the quotient of {a} divided by {b}.",
+    "a"
+   ],
+   [
+    "Find out what {a} divided by {b} equals.",
+    "a"
+   ],
+   [
+    "What do you get when you perform the division of {a} by {b}?",
+    "a"
+   ]
+  ],
+  "mod": [
+   [
+    "How much is left when you divide {a} by {b}?",
+    "a"
+   ],
+   [
+    "What's the remainder of {a} divided by {b}?",
+    "a"
+   ],
+   [
+    "When you divide {a} by {b}, what do you get left?",
+    "a"
+   ],
+   [
+    "What do you get if you divide {a} by {b} and then find the remainder?",
+    "a"
+   ],
+   [
+    "What's left over when {a} is divided by {b}?",
+    "a"
+   ],
+   [
+    "What is the remainder when dividing {a} by {b}?",
+    "a"
+   ],
+   [
+    "Calculate the remainder when {a} is divided by {b}.",
+    "a"
+   ],
+   [
+    "Determine the remainder when {a} is divided by {b}.",
+    "a"
+   ],
+   [
+    "Compute the leftover of dividing {a} by {b}.",
+    "a"
+   ],
+   [
+    "How much is left when {a} is divided by {b}?",
+    "a"
+   ],
+   [
+    "What's the remainder of dividing {a} by {b}?",
+    "a"
+   ],
+   [
+    "What do you get if you divide {a} by {b} and look at the remainder?",
+    "a"
+   ]
+  ],
+  "min": [
+   [
+    "Which of {a} or {b} is smaller?",
+    "a"
+   ],
+   [
+    "Between {a} and {b}, which is less in size?",
+    "a"
+   ],
+   [
+    "Who's the lesser, {a} or {b}?",
+    "a"
+   ],
+   [
+    "Out of {a} and {b}, which one is smaller?",
+    "a"
+   ],
+   [
+    "Is it {a} or {b} that's smaller?",
+    "a"
+   ],
+   [
+    "Smaller of the two, {a} or {b}?",
+    "a"
+   ],
+   [
+    "Which is the smaller one, {a} or {b}?",
+    "a"
+   ],
+   [
+    "Among {a} and {b}, which is smaller?",
+    "a"
+   ],
+   [
+    "Which one, {a} or {b}, is smaller?",
+    "a"
+   ],
+   [
+    "Smaller between {a} and {b}, which is it?",
+    "a"
+   ],
+   [
+    "Out of {a} and {b}, which is less in size?",
+    "a"
+   ]
+  ],
+  "max": [
+   [
+    "Which is bigger, {a} or {b}?",
+    "a"
+   ],
+   [
+    "Which one, {a} or {b}, is bigger?",
+    "a"
+   ],
+   [
+    "Between {a} and {b}, which one is bigger?",
+    "a"
+   ],
+   [
+    "When considering {a} and {b}, which one is larger?",
+    "a"
+   ],
+   [
+    "Out of {a} and {b}, which one is bigger?",
+    "a"
+   ],
+   [
+    "Which, {a} or {b}, has a greater size?",
+    "a"
+   ],
+   [
+    "Among {a} and {b}, which one is bigger?",
+    "a"
+   ],
+   [
+    "Comparing {a} and {b}, which one is the larger one?",
+    "a"
+   ],
+   [
+    "Between {a} and {b}, which one is the bigger one?",
+    "a"
+   ],
+   [
+    "Does {a} or {b} have a greater size?",
+    "a"
+   ],
+   [
+    "Is it {a} or {b} that is bigger?",
+    "a"
+   ]
+  ],
+  "sub": [
+   [
+    "If you take {a} and take away {b}, what do you get?",
+    "a"
+   ],
+   [
+    "What do you have when you subtract {b} from {a}?",
+    "a"
+   ],
+   [
+    "How much more is {a} than {b}?",
+    "a"
+   ],
+   [
+    "What is {a} reduced by {b} equal to?",
+    "a"
+   ],
+   [
+    "What is the outcome of {a} less {b}?",
+    "a"
+   ],
+   [
+    "Subtract {b} from {a} and calculate the result.",
+    "a"
+   ]
+  ]
+ }
+}

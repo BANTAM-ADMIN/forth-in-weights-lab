@@ -1,0 +1,6 @@
+{
+  "source": "experiments/self-invocation/first-token/streaks/streaks.py",
+  "test": "test_streaks.py",
+  "request": "Repair the two Boolean sequence helpers in streaks.py. longest_on returns the length of the longest uninterrupted run of True values. on_runs counts the distinct runs of True values. Both should return the integer zero for an empty sequence.",
+  "restore_after_first_pass": true
+}

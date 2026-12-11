@@ -1,0 +1,9 @@
+: sq dup * ;
+: cube dup sq * ;
+variable total
+: sum-cubes 0 total ! 6 1 do i cube total +! loop total @ ;
+sum-cubes .
+: fib dup 2 < if exit then dup 1- recurse swap 2 - recurse + ;
+10 fib .
+: fact dup 1 > if dup 1- recurse * then ;
+7 fact .

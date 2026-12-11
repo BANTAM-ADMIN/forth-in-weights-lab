@@ -1,0 +1,12 @@
+--- a/fiw/asm.py
++++ b/fiw/asm.py
+@@ -63,3 +63,9 @@
+ EXIT = alu(IN_T, OP_IN, OUT_T, r=-1, ret=True)              # exit
+ STORE_EXIT = alu(IN_N, OP_IN, OUT_MEM, d=-2, r=-1, ret=True)  # ! ;  (0x730B)
+ assert STORE_EXIT == 0x730B
++
++
++def branch_target(word: int) -> int:
++    if word < 0 or word > 24575:
++        raise ValueError("Invalid branch target")
++    return word % 8192

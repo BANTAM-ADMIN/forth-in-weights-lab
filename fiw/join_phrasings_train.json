@@ -1,0 +1,1674 @@
+{
+ "written_by": "Qwen3.5-4B, untouched, a second batch (seed 7); read for meaning by hand",
+ "dropped": {
+  "add": [
+   "What do you get when you merge {a} with {b}?",
+   "What happens when you compute {a} and {b}?",
+   "What is {a} more than nothing by the amount of {b}?",
+   "What is the result of combining {a} and {b}?",
+   "Combine {a} and {b}; what do you obtain?",
+   "What do you get when you combine {a} and {b}?",
+   "What is the result when you join {a} and {b}?",
+   "Find the value of {a} more {b}."
+  ],
+  "and": [],
+  "or": [
+   "How is {a} related to {b} via bitwise OR?",
+   "Find the bitwise OR of {a} plus {b} in binary.",
+   "Get the bitwise OR of {a} plus {b}."
+  ],
+  "xor": [
+   "Determine the bitwise difference between {a} and {b}."
+  ],
+  "mul": [
+   "If you combine {a} and {b}, what do you get?",
+   "Take {a}, then do {b} to it",
+   "{a} and {b} in a multiplication sentence",
+   "Determine the value of {a} and {b}.",
+   "What is the outcome of {a} combined with {b}?",
+   "How much is {a} when doubled by {b}?",
+   "What number comes from {a} paired with {b}?",
+   "What is {a} raised to the power of {b}?",
+   "Find the total of {a} and {b}.",
+   "What is {a} joined with {b}?",
+   "What is the result of {a} and {b} taken together?"
+  ],
+  "eq": [
+   "Could {a} be the same as {b}?",
+   "What is the relation between {a} and {b} regarding equality?",
+   "What about {a} versus {b}?",
+   "Is {b} ever equal to {a}?",
+   "Is there a difference between {a} and {b}?",
+   "What happens when we compare {a} to {b}?",
+   "Is there any difference between {a} and {b}?",
+   "What is the relationship between {a} and {b}?",
+   "Does {a} equal {b} or are they distinct?",
+   "What's the comparison between {a} and {b}?",
+   "What is the relationship between {a} and {b} if they are not equal?",
+   "Is {a} found at the same spot as {b}?",
+   "Are {a} and {b} interchangeable?",
+   "Do {a} and {b} line up?",
+   "Do {a} and {b} share a common value?"
+  ],
+  "lt": [
+   "Is the signed magnitude of {a} less than that of {b}?",
+   "For signed inputs, is the magnitude and sign combination of {a} less than that of {b}?",
+   "As signed numbers, is the magnitude or value of {a} under {b}?"
+  ],
+  "ult": [
+   "Comparing {a} and {b} as unsigned values, which is smaller?",
+   "Treat {a} and {b} as unsigned; which one is the lesser?",
+   "Between {a} and {b} as unsigned, which is the smaller?",
+   "Treating both {a} and {b} as unsigned, which is greater?",
+   "As if {a} and {b} were unsigned, does the first beat the second?",
+   "In unsigned arithmetic, does {a} yield to {b}?",
+   "When {a} and {b} are viewed as unsigned, does the former lag the latter?"
+  ]
+ },
+ "phrasings": {
+  "add": [
+   [
+    "Add {a} to {b} and tell me the result.",
+    "a"
+   ],
+   [
+    "Combine {a} and {b} into a single total.",
+    "a"
+   ],
+   [
+    "Find the value of {a} plus {b}.",
+    "a"
+   ],
+   [
+    "Calculate the total when you take {a} and {b}.",
+    "a"
+   ],
+   [
+    "Determine the outcome of adding {a} to {b}.",
+    "a"
+   ],
+   [
+    "What is {a} added together with {b}?",
+    "a"
+   ],
+   [
+    "What is the addition of {a} and {b}?",
+    "a"
+   ],
+   [
+    "Take {a} and {b} and find their sum.",
+    "a"
+   ],
+   [
+    "What is the combined amount of {a} and {b}?",
+    "a"
+   ],
+   [
+    "What results from putting {a} and {b} together?",
+    "a"
+   ],
+   [
+    "What do you get if you add {a} and {b}?",
+    "a"
+   ],
+   [
+    "I need {a} combined with {b}.",
+    "a"
+   ],
+   [
+    "What do I get if I take {a} and add {b}?",
+    "a"
+   ],
+   [
+    "Calculate {a} plus {b} for me.",
+    "a"
+   ],
+   [
+    "What is the total when {a} is increased by {b}?",
+    "a"
+   ],
+   [
+    "Give me the answer for {a} add {b}.",
+    "a"
+   ],
+   [
+    "What is {a} increased by the amount of {b}?",
+    "a"
+   ],
+   [
+    "I am looking for {b} plus {a} in this context.",
+    "a"
+   ],
+   [
+    "What is the sum of {a} and {b} specifically?",
+    "a"
+   ],
+   [
+    "What do you have if you add {a} to {b}?",
+    "a"
+   ],
+   [
+    "What do you get when you add {a} and {b}?",
+    "a"
+   ],
+   [
+    "If you sum {a} and {b}, what is the result?",
+    "a"
+   ],
+   [
+    "What is the total of {a} combined with {b}?",
+    "a"
+   ],
+   [
+    "Add {a} and {b} together; what is the answer?",
+    "a"
+   ],
+   [
+    "What results from {a} increased by {b}?",
+    "a"
+   ],
+   [
+    "What is {a} plus {b} equal to?",
+    "a"
+   ],
+   [
+    "Take {a} and {b}; what is their addition?",
+    "a"
+   ],
+   [
+    "What do you get if you put {a} and {b} together?",
+    "a"
+   ],
+   [
+    "What is the combined value of {a} and {b}?",
+    "a"
+   ],
+   [
+    "Add {a} to {b}; what is the outcome?",
+    "a"
+   ],
+   [
+    "What emerges from the addition of {a} and {b}?",
+    "a"
+   ],
+   [
+    "Add the value of {a} to the value of {b}.",
+    "a"
+   ],
+   [
+    "If I take {b} and add {a}, what is the result?",
+    "a"
+   ],
+   [
+    "Calculate the total of {a} plus {b}.",
+    "a"
+   ],
+   [
+    "Put together {a} and {b} and tell me the answer.",
+    "a"
+   ],
+   [
+    "What is the outcome of adding {b} to {a}?",
+    "a"
+   ],
+   [
+    "Find the sum resulting from {a} and {b}.",
+    "a"
+   ],
+   [
+    "What happens when {b} meets {a} in addition?",
+    "a"
+   ],
+   [
+    "Determine the result of {a} added to {b}.",
+    "a"
+   ],
+   [
+    "Compute the total for {a} plus {b}.",
+    "a"
+   ],
+   [
+    "What is the value of {a} when added to {b}?",
+    "a"
+   ],
+   [
+    "Add up the numbers {a} and {b} together.",
+    "a"
+   ],
+   [
+    "How much is the sum of {a} and {b}?",
+    "a"
+   ],
+   [
+    "What result do we get when we add {a} and {b}?",
+    "a"
+   ],
+   [
+    "If I combine {a} and {b}, what is the total?",
+    "a"
+   ],
+   [
+    "Calculate the value of {a} plus {b}.",
+    "a"
+   ],
+   [
+    "What do we obtain by adding together {a} and {b}?",
+    "a"
+   ],
+   [
+    "What is the sum resulting from {a} and {b}?",
+    "a"
+   ],
+   [
+    "Add {a} and {b}, what is the answer?",
+    "a"
+   ],
+   [
+    "What is the total when {a} is added to {b}?",
+    "a"
+   ],
+   [
+    "What is the result of adding {a} to {b}?",
+    "a"
+   ],
+   [
+    "Find the sum of {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is the final number when {a} plus {b} are used?",
+    "a"
+   ],
+   [
+    "What is the outcome of {a} added to {b}?",
+    "a"
+   ]
+  ],
+  "and": [
+   [
+    "What is the result of combining {a} and {b} with a bitwise AND?",
+    "a"
+   ],
+   [
+    "Perform a bitwise AND operation on {a} and {b}.",
+    "a"
+   ],
+   [
+    "Determine the bitwise AND value between {a} and {b}.",
+    "a"
+   ],
+   [
+    "Find the bitwise AND of {a} with {b}.",
+    "a"
+   ],
+   [
+    "Calculate the bitwise AND for {a} and {b}.",
+    "a"
+   ],
+   [
+    "What does {a} bitwise AND {b} equal?",
+    "a"
+   ],
+   [
+    "Get the bitwise AND result of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Compute the intersection at the bit level for {a} and {b} via AND.",
+    "a"
+   ],
+   [
+    "Evaluate {a} bitwise AND {b} together.",
+    "a"
+   ],
+   [
+    "Determine the result of {a} AND {b} bitwise.",
+    "a"
+   ],
+   [
+    "What is the value produced by bitwise ANDing {a} and {b}?",
+    "a"
+   ],
+   [
+    "Find {a} bitwise AND {b} together.",
+    "a"
+   ],
+   [
+    "What do you get when you bitwise AND {a} and {b}?",
+    "a"
+   ],
+   [
+    "Apply bitwise AND to {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is the result of bitwise ANDing {a} and {b}?",
+    "a"
+   ],
+   [
+    "Find the bitwise AND of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Determine the bitwise AND between {a} and {b}.",
+    "a"
+   ],
+   [
+    "What does {a} AND {b} equal using bitwise logic?",
+    "a"
+   ],
+   [
+    "What is the value of {a} bitwise AND {b}?",
+    "a"
+   ],
+   [
+    "What is the outcome of ANDing {a} and {b} in bitwise?",
+    "a"
+   ],
+   [
+    "How do you bitwise AND {a} and {b}?",
+    "a"
+   ],
+   [
+    "What is {a} AND {b} in bitwise terms?",
+    "a"
+   ],
+   [
+    "Return the bitwise AND of {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is the bitwise AND of the two values, {a} and {b}?",
+    "a"
+   ],
+   [
+    "Compute {a} bitwise AND {b}.",
+    "a"
+   ],
+   [
+    "Determine {a} & {b} as a bit operation.",
+    "a"
+   ],
+   [
+    "What result does {a} AND {b} produce?",
+    "a"
+   ],
+   [
+    "Calculate the bitwise AND between {a} and {b}.",
+    "a"
+   ],
+   [
+    "Get the value of {a} AND {b}.",
+    "a"
+   ],
+   [
+    "Perform bitwise AND on {a} with {b}.",
+    "a"
+   ],
+   [
+    "What is {a} & {b}?",
+    "a"
+   ],
+   [
+    "Determine the AND of {a} and {b} using bits.",
+    "a"
+   ],
+   [
+    "Evaluate {a} AND {b} for a single result.",
+    "a"
+   ],
+   [
+    "Show {a} AND {b} in binary logic.",
+    "a"
+   ],
+   [
+    "What do you get when you AND {a} and {b}?",
+    "a"
+   ],
+   [
+    "Find the output of {a} AND {b}.",
+    "a"
+   ],
+   [
+    "Find the bitwise AND value for {a} and {b}.",
+    "a"
+   ],
+   [
+    "Determine the bitwise AND of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Perform the bitwise AND operation on {a} and {b}.",
+    "a"
+   ],
+   [
+    "Compute the bitwise AND for {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is obtained when {a} and {b} undergo a bitwise AND?",
+    "a"
+   ],
+   [
+    "Evaluate {a} bitwise AND {b}.",
+    "a"
+   ],
+   [
+    "What is the intersection of {a} and {b} using bitwise AND?",
+    "a"
+   ],
+   [
+    "Show me the bitwise AND of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Find out what {a} bitwise AND {b} produces.",
+    "a"
+   ],
+   [
+    "What is the output of {a} AND {b} in bitwise terms?",
+    "a"
+   ],
+   [
+    "What is the result of combining {a} and {b} with bitwise AND?",
+    "a"
+   ],
+   [
+    "How do you get {a} bitwise AND-ed with {b}?",
+    "a"
+   ],
+   [
+    "Can you calculate {a} & {b}?",
+    "a"
+   ],
+   [
+    "What is the value when {a} is bitwise ANDed with {b}?",
+    "a"
+   ],
+   [
+    "Compute the bitwise intersection of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Find the result of {a} bitwise AND {b}.",
+    "a"
+   ],
+   [
+    "What does {a} look like after a bitwise AND operation with {b}?",
+    "a"
+   ],
+   [
+    "Evaluate {a} AND {b} using bitwise logic.",
+    "a"
+   ],
+   [
+    "What is {a} bitwise AND together with {b}?",
+    "a"
+   ],
+   [
+    "Determine the output of applying bitwise AND to {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is the outcome of the bitwise AND between {a} and {b}?",
+    "a"
+   ],
+   [
+    "Calculate {a} & {b} using bitwise operations.",
+    "a"
+   ],
+   [
+    "What is {a} bitwise AND combined with {b}?",
+    "a"
+   ],
+   [
+    "What is the outcome of {a} bitwise AND with {b}?",
+    "a"
+   ]
+  ],
+  "or": [
+   [
+    "Compute the result of {a} combined with {b} using bitwise OR.",
+    "a"
+   ],
+   [
+    "What do you get when you apply bitwise OR to {a} and {b}?",
+    "a"
+   ],
+   [
+    "Determine the bitwise OR value for {a} and {b}.",
+    "a"
+   ],
+   [
+    "Calculate {a} | {b} as the final answer.",
+    "a"
+   ],
+   [
+    "What is {a} bitwise OR-ed with {b}?",
+    "a"
+   ],
+   [
+    "Perform bitwise OR on inputs {a} and {b} together.",
+    "a"
+   ],
+   [
+    "Which number results from ORing {a} and {b} bit by bit?",
+    "a"
+   ],
+   [
+    "Solve for {a} combined with {b} using the bitwise OR operator.",
+    "a"
+   ],
+   [
+    "What does the expression {a} | {b} evaluate to?",
+    "a"
+   ],
+   [
+    "Get the bitwise OR sum of {a} and {b} now.",
+    "a"
+   ],
+   [
+    "Determine {a} OR {b} using standard bitwise logic.",
+    "a"
+   ],
+   [
+    "What value emerges from bitwise OR-ing {a} with {b}?",
+    "a"
+   ],
+   [
+    "Find the outcome of {a} bitwise OR {b}.",
+    "a"
+   ],
+   [
+    "What do you get when you combine {a} and {b} with a bitwise OR?",
+    "a"
+   ],
+   [
+    "If I apply bitwise OR to {a} and {b}, what result do I get?",
+    "a"
+   ],
+   [
+    "Compute the bitwise OR of {a} and {b} for me.",
+    "a"
+   ],
+   [
+    "How do I perform a bitwise OR on {a} and {b}?",
+    "a"
+   ],
+   [
+    "Evaluate the bitwise OR operation on {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is the outcome of {a} bitwise OR {b}?",
+    "a"
+   ],
+   [
+    "Find the result of {a} | {b} using bitwise logic.",
+    "a"
+   ],
+   [
+    "Determine the value of {a} bitwise OR {b}.",
+    "a"
+   ],
+   [
+    "What is {a} bitwise OR {b}?",
+    "a"
+   ],
+   [
+    "Get the bitwise OR result for {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is the answer to {a} bitwise OR {b}?",
+    "a"
+   ],
+   [
+    "Show me {a} bitwise OR {b}.",
+    "a"
+   ],
+   [
+    "Combine {a} with {b} using bitwise OR.",
+    "a"
+   ],
+   [
+    "Perform the bitwise OR operation on {a} and {b}.",
+    "a"
+   ],
+   [
+    "Find the result of ORing {a} with {b}.",
+    "a"
+   ],
+   [
+    "What do you get when you bitwise OR {a} and {b}?",
+    "a"
+   ],
+   [
+    "Compute the bitwise OR for the pair {a}, {b}.",
+    "a"
+   ],
+   [
+    "Execute a bitwise OR between {a} and {b}.",
+    "a"
+   ],
+   [
+    "Determine the bitwise OR of inputs {a} and {b}.",
+    "a"
+   ],
+   [
+    "Run bitwise OR on values {a} and {b}.",
+    "a"
+   ],
+   [
+    "Derive the bitwise OR from {a} and {b}.",
+    "a"
+   ],
+   [
+    "Apply bitwise OR to {a} and {b}.",
+    "a"
+   ],
+   [
+    "Yield the bitwise OR of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Obtain the bitwise OR result for {a}, {b}.",
+    "a"
+   ],
+   [
+    "Show the bitwise OR combining {a} with {b}.",
+    "a"
+   ],
+   [
+    "Combine {a} and {b} using a bitwise OR operation.",
+    "a"
+   ],
+   [
+    "If you bitwise OR {a} and {b}, what is the result?",
+    "a"
+   ],
+   [
+    "The bitwise OR result of {a} and {b} is?",
+    "a"
+   ],
+   [
+    "What is the output of bitwise ORing {a} and {b}?",
+    "a"
+   ],
+   [
+    "Compute the bitwise OR of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Find the bitwise OR value for {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is {a} | {b} in bitwise OR terms?",
+    "a"
+   ],
+   [
+    "Determine the bitwise OR sum of {a} and {b}.",
+    "a"
+   ],
+   [
+    "What result does {a} and {b} produce with bitwise OR?",
+    "a"
+   ],
+   [
+    "What is the bitwise OR combination of {a} and {b}?",
+    "a"
+   ],
+   [
+    "Calculate {a} bitwise OR {b} for me.",
+    "a"
+   ],
+   [
+    "What is the outcome of ORing {a} and {b} bitwise?",
+    "a"
+   ],
+   [
+    "What is the value when {a} is bitwise OR-ed with {b}?",
+    "a"
+   ],
+   [
+    "Calculate the result of bitwise OR between {a} and {b}.",
+    "a"
+   ],
+   [
+    "Find the bitwise OR of {b} and {a}.",
+    "a"
+   ],
+   [
+    "What is the value when {b} is bitwise OR'd with {a}?",
+    "a"
+   ],
+   [
+    "What results from bitwise ORing {a} and {b}?",
+    "a"
+   ],
+   [
+    "Give me the bitwise OR of {b} and {a}.",
+    "a"
+   ],
+   [
+    "What is {a} bitwise OR'd with {b}?",
+    "a"
+   ],
+   [
+    "What is the outcome of bitwise OR {b} and {a}?",
+    "a"
+   ],
+   [
+    "Compute the bitwise OR for {a} and {b}.",
+    "a"
+   ],
+   [
+    "What do {b} and {a} produce when bitwise OR'd?",
+    "a"
+   ],
+   [
+    "Find the bitwise OR sum of {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is the result of applying bitwise OR to {a} and {b}?",
+    "a"
+   ],
+   [
+    "What is obtained by bitwise ORing {b} with {a}?",
+    "a"
+   ],
+   [
+    "What is the bitwise OR operation between {a} and {b}?",
+    "a"
+   ]
+  ],
+  "xor": [
+   [
+    "What is the result of XORing {a} with {b}?",
+    "a"
+   ],
+   [
+    "Give me the XOR of {a} and {b}.",
+    "a"
+   ],
+   [
+    "What do you get when you XOR {a} and {b}?",
+    "a"
+   ],
+   [
+    "Find the bitwise XOR between {a} and {b}.",
+    "a"
+   ],
+   [
+    "Return the XOR value of {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is the outcome of XORing {a} with {b}?",
+    "a"
+   ],
+   [
+    "Evaluate the expression {a} XOR {b}.",
+    "a"
+   ],
+   [
+    "What is {b} XOR {a}?",
+    "a"
+   ],
+   [
+    "What is the bitwise exclusive-or of {a} and {b}?",
+    "a"
+   ],
+   [
+    "Find the XOR value when combining {a} and {b}.",
+    "a"
+   ],
+   [
+    "Calculate the XOR of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Give me the XOR result of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Evaluate {a} XOR {b} for me.",
+    "a"
+   ],
+   [
+    "What is the XOR sum of {a} and {b}?",
+    "a"
+   ],
+   [
+    "What does {b} XOR {a} yield?",
+    "a"
+   ],
+   [
+    "Determine the XOR of {b} and {a}.",
+    "a"
+   ],
+   [
+    "Compute the exclusive OR of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Get the bitwise XOR value for {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is {a} XORed with {b}?",
+    "a"
+   ],
+   [
+    "Find the XOR of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Compute {a} bitwise XOR {b}.",
+    "a"
+   ],
+   [
+    "What is the exclusive OR of {a} and {b}?",
+    "a"
+   ],
+   [
+    "Determine the XOR of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Find the bitwise XOR result of {a} and {b}.",
+    "a"
+   ],
+   [
+    "Apply the XOR operation between {a} and {b}.",
+    "a"
+   ],
+   [
+    "Compute the XOR of {a} and {b}.",
+    "a"
+   ],
+   [
+    "What results from XORing {a} and {b}?",
+    "a"
+   ],
+   [
+    "Execute the XOR on {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is {a} combined with {b} using XOR?",
+    "a"
+   ],
+   [
+    "Resolve {a} XOR {b}.",
+    "a"
+   ],
+   [
+    "Calculate the bitwise XOR between {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is the result of combining {a} and {b} via XOR?",
+    "a"
+   ],
+   [
+    "Solve for {a} XOR {b}.",
+    "a"
+   ],
+   [
+    "Return the XOR sum of {a} and {b}.",
+    "a"
+   ],
+   [
+    "What is the binary difference of {a} and {b} using XOR?",
+    "a"
+   ],
+   [
+    "Get the XOR of {a} and {b} now.",
+    "a"
+   ],
+   [
+    "Output the value of {a} XOR {b}.",
+    "a"
+   ]
+  ],
+  "mul": [
+   [
+    "Take {a} and multiply it by {b}.",
+    "a"
+   ],
+   [
+    "What result comes from multiplying {a} with {b}?",
+    "a"
+   ],
+   [
+    "What is the answer when you do {a} times {b}?",
+    "a"
+   ],
+   [
+    "What do you get if you multiply {b} into {a}?",
+    "a"
+   ],
+   [
+    "Determine the total of {a} and {b} when multiplied together.",
+    "a"
+   ],
+   [
+    "What is the product formed by {a} and {b}?",
+    "a"
+   ],
+   [
+    "Compute {a} multiplied by {b}.",
+    "a"
+   ],
+   [
+    "Solve for the result of {a} times {b}.",
+    "a"
+   ],
+   [
+    "What number results from {a} times {b}?",
+    "a"
+   ],
+   [
+    "The product of {a} and {b} is",
+    "a"
+   ],
+   [
+    "Multiply {a} by {b}",
+    "a"
+   ],
+   [
+    "What do you get when you take {a} and multiply it by {b}?",
+    "a"
+   ],
+   [
+    "{a} combined with {b} via multiplication",
+    "a"
+   ],
+   [
+    "The result of {a} times {b}",
+    "a"
+   ],
+   [
+    "{a} multiplied by {b}",
+    "a"
+   ],
+   [
+    "What does {a} times {b} equal?",
+    "a"
+   ],
+   [
+    "Find the value of {a} times {b}",
+    "a"
+   ],
+   [
+    "Compute {a} times {b} for me",
+    "a"
+   ],
+   [
+    "What happens when you scale {a} by {b}?",
+    "a"
+   ],
+   [
+    "What does {b} times {a} equal?",
+    "a"
+   ],
+   [
+    "The product of {a} and {b}.",
+    "a"
+   ],
+   [
+    "{a} multiplied by {b} equals what?",
+    "a"
+   ],
+   [
+    "Find the result of {a} x {b}.",
+    "a"
+   ],
+   [
+    "What is {b} multiplied by {a}?",
+    "a"
+   ],
+   [
+    "Calculate {a} times {b} for me.",
+    "a"
+   ],
+   [
+    "What does {b} times {a} make?",
+    "a"
+   ],
+   [
+    "What is the answer to {a} times {b}?",
+    "a"
+   ],
+   [
+    "Compute {b} times {a}.",
+    "a"
+   ],
+   [
+    "What is obtained when {a} is multiplied by {b}?",
+    "a"
+   ],
+   [
+    "Solve for {a} x {b}.",
+    "a"
+   ],
+   [
+    "What is the outcome of {b} times {a}?",
+    "a"
+   ],
+   [
+    "What is the result of {b} multiplied by {a}?",
+    "a"
+   ],
+   [
+    "How much do you get when you multiply {a} by {b}?",
+    "a"
+   ],
+   [
+    "What result arises from the product of {a} and {b}?",
+    "a"
+   ],
+   [
+    "If you combine {a} and {b} through multiplication, what do you get?",
+    "a"
+   ],
+   [
+    "What is the outcome of {a} multiplied by {b}?",
+    "a"
+   ],
+   [
+    "Tell me the product of {a} and {b}.",
+    "a"
+   ],
+   [
+    "What happens when {b} is multiplied by {a}?",
+    "a"
+   ],
+   [
+    "Determine the result from {a} times {b}.",
+    "a"
+   ],
+   [
+    "What is the answer to {a} multiplied by {b}?",
+    "a"
+   ],
+   [
+    "What do you get if you compute {a} * {b}?",
+    "a"
+   ],
+   [
+    "What is the sum of {a} and {b} when multiplied?",
+    "a"
+   ],
+   [
+    "What is the final number from {a} times {b}?",
+    "a"
+   ],
+   [
+    "What is the result of combining {a} and {b} multiplicatively?",
+    "a"
+   ],
+   [
+    "What's the product of {a} and {b}?",
+    "a"
+   ],
+   [
+    "If you multiply {a} by {b}, what do you get?",
+    "a"
+   ],
+   [
+    "What is {a} multiplied with {b}?",
+    "a"
+   ],
+   [
+    "If you take {a} and {b}, what is their product?",
+    "a"
+   ]
+  ],
+  "eq": [
+   [
+    "Are {a} and {b} equivalent?",
+    "a"
+   ],
+   [
+    "Can you say {a} is equal to {b}?",
+    "a"
+   ],
+   [
+    "Does {a} coincide with {b}?",
+    "a"
+   ],
+   [
+    "Is it true that {a} equals {b}?",
+    "a"
+   ],
+   [
+    "Do the values of {a} and {b} align?",
+    "a"
+   ],
+   [
+    "Is {a} precisely {b}?",
+    "a"
+   ],
+   [
+    "Does {b} match {a}?",
+    "a"
+   ],
+   [
+    "Can {a} be found equal to {b}?",
+    "a"
+   ],
+   [
+    "Does {b} correspond to {a}?",
+    "a"
+   ],
+   [
+    "Are {a} and {b} the same value?",
+    "a"
+   ],
+   [
+    "Can you tell me if {a} is identical to {b}?",
+    "a"
+   ],
+   [
+    "Is the result {a} the same as {b}?",
+    "a"
+   ],
+   [
+    "Does {a} correspond to {b}?",
+    "a"
+   ],
+   [
+    "Is {a} a duplicate of {b}?",
+    "a"
+   ],
+   [
+    "Is {a} the same thing as {b}?",
+    "a"
+   ],
+   [
+    "Does {b} equal {a}?",
+    "a"
+   ],
+   [
+    "Are the values of {a} and {b} identical?",
+    "a"
+   ],
+   [
+    "Do {a} and {b} represent the same thing?",
+    "a"
+   ],
+   [
+    "Can you tell if {a} equals {b}?",
+    "a"
+   ],
+   [
+    "Are {a} and {b} numerically equivalent?",
+    "a"
+   ],
+   [
+    "Does the number {a} equal {b}?",
+    "a"
+   ],
+   [
+    "Is {b} equal to {a}?",
+    "a"
+   ],
+   [
+    "Is {a} equal to {b} in this context?",
+    "a"
+   ],
+   [
+    "Is {b} the same as {a}?",
+    "a"
+   ],
+   [
+    "Are {a} and {b} identical?",
+    "a"
+   ],
+   [
+    "Can you tell me if {a} equals {b}?",
+    "a"
+   ],
+   [
+    "Would {a} be the same as {b}?",
+    "a"
+   ],
+   [
+    "Can {a} be considered equal to {b}?",
+    "a"
+   ],
+   [
+    "Is {a} the same number as {b}?",
+    "a"
+   ],
+   [
+    "Do the values {a} and {b} coincide?",
+    "a"
+   ],
+   [
+    "Would you say {a} is equivalent to {b}?",
+    "a"
+   ],
+   [
+    "Does the number {a} align with {b}?",
+    "a"
+   ],
+   [
+    "Is {a} matched by {b}?",
+    "a"
+   ],
+   [
+    "Are {a} and {b} the very same value?",
+    "a"
+   ],
+   [
+    "Is {a} one and the same as {b}?",
+    "a"
+   ]
+  ],
+  "lt": [
+   [
+    "Considering their signs, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "In the realm of signed numbers, comes {a} before {b}?",
+    "a"
+   ],
+   [
+    "With signs taken into account, is {a} lower in value than {b}?",
+    "a"
+   ],
+   [
+    "Given that they are signed numbers, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "When viewed as signed values, does {a} stand beneath {b}?",
+    "a"
+   ],
+   [
+    "Assuming signed numbers, is {a} inferior to {b}?",
+    "a"
+   ],
+   [
+    "If both are signed, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "Treated as signed figures, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "In a signed context, is {a} below the threshold of {b}?",
+    "a"
+   ],
+   [
+    "With signs applied, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "Would {a} be smaller than {b} if treated as signed values?",
+    "a"
+   ],
+   [
+    "In terms of signed numbers, does {a} fall below {b}?",
+    "a"
+   ],
+   [
+    "Considering signed integers, is {a} lower than {b}?",
+    "a"
+   ],
+   [
+    "Can we say {a} is less than {b} when viewed as signed numbers?",
+    "a"
+   ],
+   [
+    "Does {a} stand beneath {b} in the realm of signed numerals?",
+    "a"
+   ],
+   [
+    "If numbers are signed, is the value of {a} inferior to {b}?",
+    "a"
+   ],
+   [
+    "Is {a} numerically smaller than {b} under signed number rules?",
+    "a"
+   ],
+   [
+    "In the domain of signed values, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "Would {a} come before {b} when compared as signed quantities?",
+    "a"
+   ],
+   [
+    "Is the signed counterpart of {a} less than the signed counterpart of {b}?",
+    "a"
+   ],
+   [
+    "For signed numbers, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "Does {a} rate lower than {b} among signed numbers?",
+    "a"
+   ],
+   [
+    "In signed arithmetic, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "Is the value of {a} smaller than {b} when both are treated as signed numbers?",
+    "a"
+   ],
+   [
+    "Given signed numbers, does {a} fall below {b}?",
+    "a"
+   ],
+   [
+    "When comparing signed values, is {a} strictly less than {b}?",
+    "a"
+   ],
+   [
+    "Is the signed quantity {a} inferior to {b}?",
+    "a"
+   ],
+   [
+    "Does {a} precede {b} when ordered from smallest to largest signed number?",
+    "a"
+   ],
+   [
+    "Is {a} on the left of {b} in a standard number line of signed values?",
+    "a"
+   ],
+   [
+    "Given the signs, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "In the realm of signed numbers, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "Does the signed number {a} come before {b}?",
+    "a"
+   ],
+   [
+    "Is {a} less than {b} considering their sign status?",
+    "a"
+   ],
+   [
+    "Does {a} come before {b} when treating both as signed values?",
+    "a"
+   ],
+   [
+    "Is the signed value of {a} lower than the signed value of {b}?",
+    "a"
+   ],
+   [
+    "Given that both are signed numbers, would {a} be smaller than {b}?",
+    "a"
+   ],
+   [
+    "If interpreted as signed figures, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "When viewed as signed quantities, does {a} fall short of {b}?",
+    "a"
+   ],
+   [
+    "In the context of signed arithmetic, is {a} strictly less than {b}?",
+    "a"
+   ],
+   [
+    "If {a} and {b} carry signs, is the first value less than the second?",
+    "a"
+   ],
+   [
+    "Is the signed integer {a} smaller in comparison to the signed integer {b}?",
+    "a"
+   ],
+   [
+    "When treated as signed numbers, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "In the signed number system, does {a} come before {b}?",
+    "a"
+   ],
+   [
+    "As signed numbers, is the value of {a} lower than {b}?",
+    "a"
+   ],
+   [
+    "If we consider signed numbers, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "Within the context of signed numbers, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "Taking signed numbers into account, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "As signed numbers, does {a} fall below {b}?",
+    "a"
+   ],
+   [
+    "In terms of signed numbers, is {a} lesser than {b}?",
+    "a"
+   ],
+   [
+    "When viewed as signed numbers, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "Considering signed numbers, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "As signed numbers, does {a} rank lower than {b}?",
+    "a"
+   ],
+   [
+    "In the realm of signed numbers, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "As signed numbers, is {a} strictly less than {b}?",
+    "a"
+   ],
+   [
+    "As signed numbers, does {a} compare as lower than {b}?",
+    "a"
+   ]
+  ],
+  "ult": [
+   [
+    "Considering them as unsigned numbers, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "If interpreted without a sign, is the value of {a} lower than {b}?",
+    "a"
+   ],
+   [
+    "As non-negative integers, would {a} be less than {b}?",
+    "a"
+   ],
+   [
+    "In the unsigned system, is {a} smaller in magnitude than {b}?",
+    "a"
+   ],
+   [
+    "Treating both as unsigned, is {a} inferior to {b}?",
+    "a"
+   ],
+   [
+    "When viewed as unsigned quantities, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "In unsigned notation, does {b} exceed {a}?",
+    "a"
+   ],
+   [
+    "Is the unsigned value of {a} lower than that of {b}?",
+    "a"
+   ],
+   [
+    "As unsigned numbers, is the quantity {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "Under unsigned interpretation, is {a} strictly less than {b}?",
+    "a"
+   ],
+   [
+    "In unsigned math, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "If {a} and {b} are treated as unsigned values, does the first one come before the second?",
+    "a"
+   ],
+   [
+    "When considering them without signs, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "As non-negative integers, does {a} fall below {b}?",
+    "a"
+   ],
+   [
+    "Considering them as unsigned, is the value of {a} lower than {b}?",
+    "a"
+   ],
+   [
+    "As unsigned quantities, does {b} exceed {a}?",
+    "a"
+   ],
+   [
+    "As unsigned numbers, does {b} stand higher than {a}?",
+    "a"
+   ],
+   [
+    "Can you tell me if {a} comes before {b} in unsigned arithmetic?",
+    "a"
+   ],
+   [
+    "In unsigned notation, does {a} fall below {b}?",
+    "a"
+   ],
+   [
+    "When viewed as unsigned digits, is the value of {a} less than {b}?",
+    "a"
+   ],
+   [
+    "Is {a} numerically inferior to {b} in an unsigned context?",
+    "a"
+   ],
+   [
+    "Does {a} rank lower than {b} if both are interpreted as unsigned numbers?",
+    "a"
+   ],
+   [
+    "For unsigned representations, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "Is the unsigned value of {a} strictly less than the unsigned value of {b}?",
+    "a"
+   ],
+   [
+    "Can you determine whether {a} is less than {b} as unsigned figures?",
+    "a"
+   ],
+   [
+    "In unsigned math, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "Is {a} lower than {b} when considering them as unsigned quantities?",
+    "a"
+   ],
+   [
+    "When treated as unsigned, is the magnitude of {a} less than {b}?",
+    "a"
+   ],
+   [
+    "As non-negative integers, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "Considering unsigned values, is {a} inferior to {b}?",
+    "a"
+   ],
+   [
+    "As unsigned quantities, is {a} less than {b}?",
+    "a"
+   ],
+   [
+    "In an unsigned context, is the value of {a} lower than {b}?",
+    "a"
+   ],
+   [
+    "As unsigned, does {b} exceed {a}?",
+    "a"
+   ],
+   [
+    "With unsigned interpretation, is {a} strictly less than {b}?",
+    "a"
+   ],
+   [
+    "When treated as unsigned values, does {a} fall short of {b}?",
+    "a"
+   ],
+   [
+    "In unsigned terms, is the magnitude of {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "Assuming unsigned interpretation, does {b} exceed {a}?",
+    "a"
+   ],
+   [
+    "Without sign consideration, is {a} lower than {b}?",
+    "a"
+   ],
+   [
+    "If {a} and {b} are unsigned, does the first come before the second?",
+    "a"
+   ],
+   [
+    "Under an unsigned regime, does {a} precede {b}?",
+    "a"
+   ],
+   [
+    "With no sign bits, is {a} numerically inferior to {b}?",
+    "a"
+   ],
+   [
+    "Considering only unsigned values, does {b} surpass {a}?",
+    "a"
+   ],
+   [
+    "Without the concept of negatives, is {a} smaller than {b}?",
+    "a"
+   ],
+   [
+    "For unsigned integers, does {a} rank below {b}?",
+    "a"
+   ]
+  ]
+ }
+}

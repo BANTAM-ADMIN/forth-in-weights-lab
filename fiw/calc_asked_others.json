@@ -1,0 +1,376 @@
+{
+ "written_by": "Qwen3-4B and Phi-4-mini, before these operations existed: lines from their lists of sums the machine did not do that are one subtraction, even division or remainder of two whole numbers. Found by fixed rules (in docs/design-calc.md), answers worked out by the same code, read by hand.",
+ "questions": [
+  {
+   "text": "What is the remainder when 47 is divided by 7?",
+   "op": "mod",
+   "n": 47,
+   "x": 7,
+   "answer": 5
+  },
+  {
+   "text": "What is the remainder when 17 is divided by 5?",
+   "op": "mod",
+   "n": 17,
+   "x": 5,
+   "answer": 2
+  },
+  {
+   "text": "What is the remainder when 17 is divided by 3?",
+   "op": "mod",
+   "n": 17,
+   "x": 3,
+   "answer": 2
+  },
+  {
+   "text": "What is the remainder when 27 is divided by 5?",
+   "op": "mod",
+   "n": 27,
+   "x": 5,
+   "answer": 2
+  },
+  {
+   "text": "What is the remainder when 34 is divided by 5?",
+   "op": "mod",
+   "n": 34,
+   "x": 5,
+   "answer": 4
+  },
+  {
+   "text": "What's the remainder when 25 is divided by 6?",
+   "op": "mod",
+   "n": 25,
+   "x": 6,
+   "answer": 1
+  },
+  {
+   "text": "Divide 72 by 9.",
+   "op": "div",
+   "n": 72,
+   "x": 9,
+   "answer": 8
+  },
+  {
+   "text": "Subtract 12 from 30.",
+   "op": "sub",
+   "n": 30,
+   "x": 12,
+   "answer": 18
+  },
+  {
+   "text": "Subtract 10 from 45.",
+   "op": "sub",
+   "n": 45,
+   "x": 10,
+   "answer": 35
+  },
+  {
+   "text": "What is 49 divided by 7?",
+   "op": "div",
+   "n": 49,
+   "x": 7,
+   "answer": 7
+  },
+  {
+   "text": "What is 60 divided by 10?",
+   "op": "div",
+   "n": 60,
+   "x": 10,
+   "answer": 6
+  },
+  {
+   "text": "What is 100 divided by 4?",
+   "op": "div",
+   "n": 100,
+   "x": 4,
+   "answer": 25
+  },
+  {
+   "text": "What is 10 minus 8?",
+   "op": "sub",
+   "n": 10,
+   "x": 8,
+   "answer": 2
+  },
+  {
+   "text": "Subtract 6 from 15.",
+   "op": "sub",
+   "n": 15,
+   "x": 6,
+   "answer": 9
+  },
+  {
+   "text": "Divide 9 by 3.",
+   "op": "div",
+   "n": 9,
+   "x": 3,
+   "answer": 3
+  },
+  {
+   "text": "What is 80 minus 40?",
+   "op": "sub",
+   "n": 80,
+   "x": 40,
+   "answer": 40
+  },
+  {
+   "text": "Divide 120 by 8.",
+   "op": "div",
+   "n": 120,
+   "x": 8,
+   "answer": 15
+  },
+  {
+   "text": "Subtract 3 from 10.",
+   "op": "sub",
+   "n": 10,
+   "x": 3,
+   "answer": 7
+  },
+  {
+   "text": "Divide 50 by 5.",
+   "op": "div",
+   "n": 50,
+   "x": 5,
+   "answer": 10
+  },
+  {
+   "text": "Subtract 4 from 10.",
+   "op": "sub",
+   "n": 10,
+   "x": 4,
+   "answer": 6
+  },
+  {
+   "text": "What is 20 divided by 4?",
+   "op": "div",
+   "n": 20,
+   "x": 4,
+   "answer": 5
+  },
+  {
+   "text": "What is 50 minus 30?",
+   "op": "sub",
+   "n": 50,
+   "x": 30,
+   "answer": 20
+  },
+  {
+   "text": "What is the remainder when 45 is divided by 6?",
+   "op": "mod",
+   "n": 45,
+   "x": 6,
+   "answer": 3
+  },
+  {
+   "text": "Divide 81 by 9.",
+   "op": "div",
+   "n": 81,
+   "x": 9,
+   "answer": 9
+  },
+  {
+   "text": "Subtract 10 from 100.",
+   "op": "sub",
+   "n": 100,
+   "x": 10,
+   "answer": 90
+  },
+  {
+   "text": "Subtract 5 from 15.",
+   "op": "sub",
+   "n": 15,
+   "x": 5,
+   "answer": 10
+  },
+  {
+   "text": "Divide 100 by 5.",
+   "op": "div",
+   "n": 100,
+   "x": 5,
+   "answer": 20
+  },
+  {
+   "text": "Subtract 8 from 18.",
+   "op": "sub",
+   "n": 18,
+   "x": 8,
+   "answer": 10
+  },
+  {
+   "text": "Subtract 2 from 6.",
+   "op": "sub",
+   "n": 6,
+   "x": 2,
+   "answer": 4
+  },
+  {
+   "text": "Subtract 12 from 50.",
+   "op": "sub",
+   "n": 50,
+   "x": 12,
+   "answer": 38
+  },
+  {
+   "text": "What is 30 divided by 6?",
+   "op": "div",
+   "n": 30,
+   "x": 6,
+   "answer": 5
+  },
+  {
+   "text": "Divide 72 by 8.",
+   "op": "div",
+   "n": 72,
+   "x": 8,
+   "answer": 9
+  },
+  {
+   "text": "Subtract 2 from 3.",
+   "op": "sub",
+   "n": 3,
+   "x": 2,
+   "answer": 1
+  },
+  {
+   "text": "Subtract 7 from 14.",
+   "op": "sub",
+   "n": 14,
+   "x": 7,
+   "answer": 7
+  },
+  {
+   "text": "Subtract 3 from 9.",
+   "op": "sub",
+   "n": 9,
+   "x": 3,
+   "answer": 6
+  },
+  {
+   "text": "Subtract 4 from 12.",
+   "op": "sub",
+   "n": 12,
+   "x": 4,
+   "answer": 8
+  },
+  {
+   "text": "Subtract 9 from 27.",
+   "op": "sub",
+   "n": 27,
+   "x": 9,
+   "answer": 18
+  },
+  {
+   "text": "Divide 64 by 8.",
+   "op": "div",
+   "n": 64,
+   "x": 8,
+   "answer": 8
+  },
+  {
+   "text": "Subtract 8 from 16.",
+   "op": "sub",
+   "n": 16,
+   "x": 8,
+   "answer": 8
+  },
+  {
+   "text": "What is 25 divided by 5?",
+   "op": "div",
+   "n": 25,
+   "x": 5,
+   "answer": 5
+  },
+  {
+   "text": "Subtract 5 from 25.",
+   "op": "sub",
+   "n": 25,
+   "x": 5,
+   "answer": 20
+  },
+  {
+   "text": "Subtract 9 from 54.",
+   "op": "sub",
+   "n": 54,
+   "x": 9,
+   "answer": 45
+  },
+  {
+   "text": "What is 8 minus 4?",
+   "op": "sub",
+   "n": 8,
+   "x": 4,
+   "answer": 4
+  },
+  {
+   "text": "Divide 60 by 3.",
+   "op": "div",
+   "n": 60,
+   "x": 3,
+   "answer": 20
+  },
+  {
+   "text": "Subtract 6 from 30.",
+   "op": "sub",
+   "n": 30,
+   "x": 6,
+   "answer": 24
+  },
+  {
+   "text": "How much is 150 minus 89?",
+   "op": "sub",
+   "n": 150,
+   "x": 89,
+   "answer": 61
+  },
+  {
+   "text": "If you divide 90 by 3, what is the result?",
+   "op": "div",
+   "n": 90,
+   "x": 3,
+   "answer": 30
+  },
+  {
+   "text": "What is the remainder when 47 is divided by 6?",
+   "op": "mod",
+   "n": 47,
+   "x": 6,
+   "answer": 5
+  },
+  {
+   "text": "What is the remainder when you divide 99 by 7?",
+   "op": "mod",
+   "n": 99,
+   "x": 7,
+   "answer": 1
+  },
+  {
+   "text": "What is the remainder when you divide 245 by 10?",
+   "op": "mod",
+   "n": 245,
+   "x": 10,
+   "answer": 5
+  },
+  {
+   "text": "What is the remainder when you divide 143 by 9?",
+   "op": "mod",
+   "n": 143,
+   "x": 9,
+   "answer": 8
+  },
+  {
+   "text": "What's the remainder when 27 is divided by 5?",
+   "op": "mod",
+   "n": 27,
+   "x": 5,
+   "answer": 2
+  },
+  {
+   "text": "Subtract 5 from 16.",
+   "op": "sub",
+   "n": 16,
+   "x": 5,
+   "answer": 11
+  }
+ ]
+}

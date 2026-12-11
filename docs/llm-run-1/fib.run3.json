@@ -1,0 +1,12 @@
+{
+ "code": ": fib 0 1 swap 1+ 1 do 2dup + swap loop drop ;\n22 fib .\n",
+ "ran": false,
+ "out": "",
+ "why": "the machine stopped: a stack past its end",
+ "instructions": 0,
+ "checked": 0,
+ "words": 0,
+ "pure": 0,
+ "machine": null,
+ "clean": false
+}

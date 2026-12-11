@@ -1,0 +1,6 @@
+{
+  "source": "experiments/self-invocation/selection/clockface/clockface.py",
+  "test": "test_clockface.py",
+  "request": "Correct hour_label in clockface.py. Given a 24-hour clock hour from 0 through 23, return its integer label on a twelve-hour dial. Midnight and noon both have label 12.",
+  "restore_after_first_pass": true
+}

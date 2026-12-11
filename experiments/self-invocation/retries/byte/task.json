@@ -1,0 +1,5 @@
+{
+  "source": "experiments/self-invocation/retries/byte/signed_byte.py",
+  "test": "test_byte.py",
+  "request": "Repair the two's-complement byte conversions in signed_byte.py. encode_byte takes any integer from -128 through 127 and returns its unsigned byte value from 0 through 255. decode_byte performs the inverse on a valid unsigned byte. Work one function at a time and check each edit before moving on."
+}

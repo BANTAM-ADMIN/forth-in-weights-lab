@@ -1,0 +1,6 @@
+{
+  "source": "fiw/asm.py",
+  "test": "test_asm.py",
+  "signature": "def branch_target(word: int) -> int:",
+  "request": "Add branch_target(word) to the assembler and preserve its existing behavior. A branch word is an integer in one of three consecutive pages: 0..8191 for a jump, 8192..16383 for a conditional jump, or 16384..24575 for a call. Return its zero-based offset within its page, i.e. the remainder after dividing the word by 8192. Every other integer must raise ValueError. For example, the destination of 17, 8209, and 16401 is 17 in each case. The destination of 24575 is 8191. The words -1, 24576, and 65536 are invalid."
+}

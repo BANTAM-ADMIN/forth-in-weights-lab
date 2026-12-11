@@ -1,0 +1,2177 @@
+{
+  "llama_cpp": "779b413a673d8c05b3be7c7108bf5d5e45841f9b",
+  "factory": "956ca30b8457bdc178d095b34a6d95b4332f311c",
+  "hexaforth": "a3308d786bd9b95d8d36a62ce90411de05d2dbf2",
+  "runtime": "Stock llama-server CPU F16, 16384 context, one slot, greedy",
+  "weights": {
+    "Qwen3-0.6B": {
+      "snapshot": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "sha256": "76870c93381ced5122b8fd413c33dd2a5f9eca7f1f19ff53cab1aa913bd1a4e8"
+    },
+    "Qwen3-4B": {
+      "snapshot": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "sha256": "16d409f4238b91112551aea46efce6f86b67c4778e18692fe1cd97a8c1e0af2c"
+    }
+  },
+  "compiler_regression": "322 original Qwen3-0.6B tensors rebuilt bit-for-bit",
+  "runs": [
+    {
+      "id": "run-mB4uzC9T",
+      "model": "Qwen3-0.6B",
+      "mode": "dispatcher with function adapter",
+      "task": {
+        "source": "fiw/asm.py",
+        "test": "test_asm.py",
+        "signature": "def branch_target(word: int) -> int:",
+        "request": "Add branch_target(word) to the assembler and preserve its existing behavior. A branch word is an integer in one of three consecutive pages: 0..8191 for a jump, 8192..16383 for a conditional jump, or 16384..24575 for a call. Return its zero-based offset within its page, i.e. the remainder after dividing the word by 8192. Every other integer must raise ValueError. For example, the destination of 17, 8209, and 16401 is 17 in each case. The destination of 24575 is 8191. The words -1, 24576, and 65536 are invalid."
+      },
+      "baseline": "FAILED (errors=10)",
+      "transcript_sha256": "80695553db2a216e482663e4ef7ce50f724a6263ed947967ae50e2619e8b4328",
+      "worker_actions": [
+        "read_file",
+        "replace",
+        "shell",
+        "done"
+      ],
+      "test_exits": [
+        0
+      ],
+      "refusals": {},
+      "factory_turns": 4,
+      "factory_done": true,
+      "factory_verification": "pass",
+      "forth_release": true,
+      "controller_trace": [
+        {
+          "stage": "route after reset",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 1 or 0 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:10|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:00|>",
+            "<|fiw:s7:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:10|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:11|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "release",
+          "receipts": [
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        }
+      ],
+      "c_vm_score": {
+        "calls": 19,
+        "tokens": 143,
+        "live_calls": 7,
+        "live_tokens": 51
+      },
+      "independent_grader": {
+        "passed": true,
+        "function_present": true,
+        "instructions_correct": 65536,
+        "instructions_total": 65536,
+        "out_of_range_correct": 6,
+        "out_of_range_total": 6,
+        "existing_assembler_preserved": true
+      },
+      "patch_sha256": "a0774d1f7fbe6d8c34e9ff0a72d9c027c14814de76c7b2bc7ae1970e588ffec4",
+      "repeat": {
+        "id": "run-odGTQUla",
+        "same_patch": true,
+        "grading": {
+          "passed": true,
+          "function_present": true,
+          "instructions_correct": 65536,
+          "instructions_total": 65536,
+          "out_of_range_correct": 6,
+          "out_of_range_total": 6,
+          "existing_assembler_preserved": true
+        },
+        "c_vm_score": {
+          "calls": 19,
+          "tokens": 143,
+          "live_calls": 7,
+          "live_tokens": 51
+        }
+      }
+    },
+    {
+      "id": "run-tFZBDdzO",
+      "model": "Qwen3-0.6B",
+      "mode": "veto only, native JSON",
+      "task": {
+        "source": "fiw/asm.py",
+        "test": "test_asm.py",
+        "signature": "def branch_target(word: int) -> int:",
+        "request": "Add branch_target(word) to the assembler and preserve its existing behavior. A branch word is an integer in one of three consecutive pages: 0..8191 for a jump, 8192..16383 for a conditional jump, or 16384..24575 for a call. Return its zero-based offset within its page, i.e. the remainder after dividing the word by 8192. Every other integer must raise ValueError. For example, the destination of 17, 8209, and 16401 is 17 in each case. The destination of 24575 is 8191. The words -1, 24576, and 65536 are invalid."
+      },
+      "baseline": "FAILED (errors=10)",
+      "transcript_sha256": "d8567a81e2da9052071ec0e121f5aa146f1fadfa0ac3b2ee9413535cc4f61754",
+      "worker_actions": [
+        "replace",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done"
+      ],
+      "test_exits": [],
+      "refusals": {
+        "replace": 1,
+        "done": 11
+      },
+      "factory_turns": 12,
+      "factory_done": false,
+      "factory_verification": "fail",
+      "forth_release": false,
+      "controller_trace": [
+        {
+          "stage": "edit",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "release",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        }
+      ],
+      "c_vm_score": {
+        "calls": 25,
+        "tokens": 157,
+        "live_calls": 13,
+        "live_tokens": 65
+      },
+      "independent_grader": {
+        "passed": false,
+        "function_present": false,
+        "instructions_correct": 0,
+        "instructions_total": 65536,
+        "out_of_range_correct": 0,
+        "out_of_range_total": 6,
+        "existing_assembler_preserved": true
+      },
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "run-ZhErRG6i",
+      "model": "Qwen3-0.6B",
+      "mode": "dispatcher with native JSON",
+      "task": {
+        "source": "fiw/asm.py",
+        "test": "test_asm.py",
+        "signature": "def branch_target(word: int) -> int:",
+        "request": "Add branch_target(word) to the assembler and preserve its existing behavior. A branch word is an integer in one of three consecutive pages: 0..8191 for a jump, 8192..16383 for a conditional jump, or 16384..24575 for a call. Return its zero-based offset within its page, i.e. the remainder after dividing the word by 8192. Every other integer must raise ValueError. For example, the destination of 17, 8209, and 16401 is 17 in each case. The destination of 24575 is 8191. The words -1, 24576, and 65536 are invalid."
+      },
+      "baseline": "FAILED (errors=10)",
+      "transcript_sha256": "d8d4e80c473dcf1a64a65ea371cecdf98bc41045748ee2130ebfe6c154d7adfe",
+      "worker_actions": [
+        "read_file",
+        "replace",
+        "shell",
+        "shell",
+        "shell",
+        "shell",
+        "shell",
+        "shell",
+        "shell",
+        "shell"
+      ],
+      "test_exits": [],
+      "refusals": {
+        "shell": 8
+      },
+      "factory_turns": 12,
+      "factory_done": false,
+      "factory_verification": "fail",
+      "forth_release": false,
+      "controller_trace": [
+        {
+          "stage": "route after reset",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 1 or 0 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:10|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:00|>",
+            "<|fiw:s7:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "release",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        }
+      ],
+      "c_vm_score": {
+        "calls": 26,
+        "tokens": 210,
+        "live_calls": 14,
+        "live_tokens": 118
+      },
+      "independent_grader": {
+        "passed": false,
+        "function_present": false,
+        "instructions_correct": 0,
+        "instructions_total": 65536,
+        "out_of_range_correct": 0,
+        "out_of_range_total": 6,
+        "existing_assembler_preserved": false
+      },
+      "patch_sha256": "008bfb19ffaf841141ec6834bc8dfdb948159f64eefe6952afdde8e7c8b4c637"
+    },
+    {
+      "id": "run-EiKsixGC",
+      "model": "Qwen3-4B",
+      "mode": "dispatcher with native JSON, before append guidance",
+      "task": {
+        "source": "fiw/asm.py",
+        "test": "test_asm.py",
+        "signature": "def branch_target(word: int) -> int:",
+        "request": "Add branch_target(word) to the assembler and preserve its existing behavior. A branch word is an integer in one of three consecutive pages: 0..8191 for a jump, 8192..16383 for a conditional jump, or 16384..24575 for a call. Return its zero-based offset within its page, i.e. the remainder after dividing the word by 8192. Every other integer must raise ValueError. For example, the destination of 17, 8209, and 16401 is 17 in each case. The destination of 24575 is 8191. The words -1, 24576, and 65536 are invalid."
+      },
+      "baseline": "FAILED (errors=10)",
+      "transcript_sha256": "12cd39ec398a1642d0832c79423c88b85f0ca3639ce1dd93d04e043dc9ac193d",
+      "worker_actions": [
+        "read_file",
+        "replace",
+        "shell",
+        "replace",
+        "shell",
+        "replace",
+        "shell",
+        "replace",
+        "done",
+        "replace",
+        "shell",
+        "done"
+      ],
+      "test_exits": [
+        1,
+        1,
+        1,
+        0
+      ],
+      "refusals": {
+        "done": 1
+      },
+      "factory_turns": 12,
+      "factory_done": true,
+      "factory_verification": "pass",
+      "forth_release": true,
+      "controller_trace": [
+        {
+          "stage": "route after reset",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 1 or 0 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:10|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:00|>",
+            "<|fiw:s7:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:01|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:01|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:01|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:01|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:01|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:10|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:11|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "release",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        }
+      ],
+      "c_vm_score": {
+        "calls": 32,
+        "tokens": 240,
+        "live_calls": 20,
+        "live_tokens": 148
+      },
+      "independent_grader": {
+        "passed": false,
+        "function_present": true,
+        "instructions_correct": 65536,
+        "instructions_total": 65536,
+        "out_of_range_correct": 6,
+        "out_of_range_total": 6,
+        "existing_assembler_preserved": false
+      },
+      "patch_sha256": "eeeac5efdf02cbd3d6072c743211d87281744993b674b65bd1fb23bbb87542a8"
+    },
+    {
+      "id": "run-wUFAPnhX",
+      "model": "Qwen3-4B",
+      "mode": "dispatcher with native JSON",
+      "task": {
+        "source": "fiw/asm.py",
+        "test": "test_targets.py",
+        "request": "Fix the address validation inside _branch(kind, target) in asm.py. Its current assert disappears under Python -O. Make it raise ValueError for targets below 0 or above 8191, in both regular and optimized Python. Keep all valid instruction encodings and the three public wrappers jump, jump0, and call unchanged. Edit the existing validation in _branch."
+      },
+      "baseline": "FAILED (failures=7)",
+      "transcript_sha256": "ada85b98ecfa792e314c20eedc8a2bca6c34050364c9df47a7db723449e3e6c6",
+      "worker_actions": [
+        "read_file",
+        "replace",
+        "shell",
+        "replace",
+        "shell",
+        "replace",
+        "shell",
+        "done"
+      ],
+      "test_exits": [
+        1,
+        1,
+        0
+      ],
+      "refusals": {},
+      "factory_turns": 8,
+      "factory_done": true,
+      "factory_verification": "pass",
+      "forth_release": true,
+      "controller_trace": [
+        {
+          "stage": "route after reset",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 1 or 0 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:10|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:00|>",
+            "<|fiw:s7:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:01|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:01|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:10|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:11|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "release",
+          "receipts": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        }
+      ],
+      "c_vm_score": {
+        "calls": 25,
+        "tokens": 189,
+        "live_calls": 13,
+        "live_tokens": 97
+      },
+      "independent_grader": {
+        "passed": true,
+        "other_definitions_preserved": true,
+        "modes": [
+          {
+            "optimization": 0,
+            "valid_correct": 24576,
+            "invalid_correct": 24
+          },
+          {
+            "optimization": 1,
+            "valid_correct": 24576,
+            "invalid_correct": 24
+          }
+        ]
+      },
+      "independent_baseline": {
+        "passed": false,
+        "other_definitions_preserved": true,
+        "modes": [
+          {
+            "optimization": 0,
+            "valid_correct": 24576,
+            "invalid_correct": 0
+          },
+          {
+            "optimization": 1,
+            "valid_correct": 24576,
+            "invalid_correct": 0
+          }
+        ]
+      },
+      "patch_sha256": "b69a4e5781cdb547cd2ce07528c5dbd70c02de10cc3954477301e2f32a76da84"
+    },
+    {
+      "id": "run-nEZNf2sH",
+      "model": "Qwen3-0.6B",
+      "mode": "dispatcher with focused native JSON",
+      "task": {
+        "source": "fiw/asm.py",
+        "test": "test_targets.py",
+        "request": "Fix the address validation inside _branch(kind, target) in asm.py. Its current assert disappears under Python -O. Make it raise ValueError for targets below 0 or above 8191, in both regular and optimized Python. Keep all valid instruction encodings and the three public wrappers jump, jump0, and call unchanged. Edit the existing validation in _branch."
+      },
+      "baseline": "FAILED (failures=7)",
+      "transcript_sha256": "13a36484d30280371410dc5d49610d2a40ad72eb7d47bca73c13bdaffee08f61",
+      "worker_actions": [
+        "read_file",
+        "replace",
+        "done",
+        "replace",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done",
+        "done"
+      ],
+      "test_exits": [],
+      "refusals": {
+        "done": 9
+      },
+      "factory_turns": 12,
+      "factory_done": false,
+      "factory_verification": "fail",
+      "forth_release": false,
+      "controller_trace": [
+        {
+          "stage": "route after reset",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 1 or 0 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:10|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:00|>",
+            "<|fiw:s7:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "release",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>"
+          ],
+          "token": " done"
+        }
+      ],
+      "c_vm_score": {
+        "calls": 36,
+        "tokens": 260,
+        "live_calls": 24,
+        "live_tokens": 168
+      },
+      "independent_grader": {
+        "passed": false,
+        "other_definitions_preserved": true,
+        "modes": [
+          {
+            "optimization": 0,
+            "valid_correct": 24576,
+            "invalid_correct": 0
+          },
+          {
+            "optimization": 1,
+            "valid_correct": 24576,
+            "invalid_correct": 0
+          }
+        ]
+      },
+      "patch_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "id": "run-dO9qUuhC",
+      "model": "Qwen3-0.6B",
+      "mode": "dispatcher with function adapter",
+      "task": {
+        "source": "fiw/asm.py",
+        "signature": "def _branch(kind: int, target: int) -> int:",
+        "test": "test_targets.py",
+        "request": "Fix the address validation inside _branch(kind, target) in asm.py. Its current assert disappears under Python -O. Make it raise ValueError for targets below 0 or above 8191, in both regular and optimized Python. Keep all valid instruction encodings and the three public wrappers jump, jump0, and call unchanged. Edit the existing validation in _branch."
+      },
+      "baseline": "FAILED (failures=7)",
+      "transcript_sha256": "c56dede2452cef292b244e2c65dd2680055f7ad075c90739c1cde471963a26c0",
+      "worker_actions": [
+        "read_file",
+        "replace",
+        "shell",
+        "done"
+      ],
+      "test_exits": [
+        0
+      ],
+      "refusals": {},
+      "factory_turns": 4,
+      "factory_done": true,
+      "factory_verification": "pass",
+      "forth_release": true,
+      "controller_trace": [
+        {
+          "stage": "route after reset",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 1 or 0 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:10|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:00|>",
+            "<|fiw:s7:0|>"
+          ],
+          "token": " done"
+        },
+        {
+          "stage": "route after read",
+          "receipts": [
+            0
+          ],
+          "word": "flag @ 0 or 0 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:00|>",
+            "<|fiw:s3:0|>",
+            "<|fiw:s4:00|>",
+            "<|fiw:s5:0|>",
+            "<|fiw:s6:01|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "edit",
+          "receipts": [
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after edit",
+          "receipts": [
+            0,
+            0
+          ],
+          "word": "flag @ 1 or 1 and 0 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:0|>",
+            "<|fiw:s2:01|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:10|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "route after test",
+          "receipts": [
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 0 or 1 and 1 or",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:10|>",
+            "<|fiw:s3:1|>",
+            "<|fiw:s4:11|>",
+            "<|fiw:s5:1|>",
+            "<|fiw:s6:11|>",
+            "<|fiw:s7:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "finish",
+          "receipts": [
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        },
+        {
+          "stage": "release",
+          "receipts": [
+            0,
+            0,
+            1
+          ],
+          "word": "flag @ 1 and",
+          "trace": [
+            "<|fiw:s0:_|>",
+            "<|fiw:s1:1|>",
+            "<|fiw:s2:11|>",
+            "<|fiw:s3:1|>"
+          ],
+          "token": " run"
+        }
+      ],
+      "c_vm_score": {
+        "calls": 19,
+        "tokens": 143,
+        "live_calls": 7,
+        "live_tokens": 51
+      },
+      "independent_grader": {
+        "passed": true,
+        "other_definitions_preserved": true,
+        "modes": [
+          {
+            "optimization": 0,
+            "valid_correct": 24576,
+            "invalid_correct": 24
+          },
+          {
+            "optimization": 1,
+            "valid_correct": 24576,
+            "invalid_correct": 24
+          }
+        ]
+      },
+      "patch_sha256": "3b114b1aa00347cdf5120037bff823f2f393bc1b9c6c1848fbd06270200010ab",
+      "repeat": {
+        "id": "run-dcrZIPpL",
+        "same_patch": true,
+        "grading": {
+          "passed": true,
+          "other_definitions_preserved": true,
+          "modes": [
+            {
+              "optimization": 0,
+              "valid_correct": 24576,
+              "invalid_correct": 24
+            },
+            {
+              "optimization": 1,
+              "valid_correct": 24576,
+              "invalid_correct": 24
+            }
+          ]
+        },
+        "c_vm_score": {
+          "calls": 19,
+          "tokens": 143,
+          "live_calls": 7,
+          "live_tokens": 51
+        }
+      }
+    }
+  ]
+}

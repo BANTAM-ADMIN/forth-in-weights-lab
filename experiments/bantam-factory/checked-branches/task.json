@@ -1,0 +1,6 @@
+{
+  "source": "fiw/asm.py",
+  "signature": "def _branch(kind: int, target: int) -> int:",
+  "test": "test_targets.py",
+  "request": "Fix the address validation inside _branch(kind, target) in asm.py. Its current assert disappears under Python -O. Make it raise ValueError for targets below 0 or above 8191, in both regular and optimized Python. Keep all valid instruction encodings and the three public wrappers jump, jump0, and call unchanged. Edit the existing validation in _branch."
+}

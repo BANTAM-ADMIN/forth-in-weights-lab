@@ -1,0 +1,5 @@
+{
+  "source": "experiments/self-invocation/spontaneous/runs/runs.py",
+  "test": "test_runs.py",
+  "request": "Repair collapse_runs in runs.py. It takes a string and keeps only the first character of each consecutive run of identical characters. Characters that recur later must be preserved."
+}

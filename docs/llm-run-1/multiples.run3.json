@@ -1,0 +1,12 @@
+{
+ "code": "variable acc\n: sum-multiples 0 acc ! 1 299 do i 3 u/mod drop i 7 u/mod drop i 3 u/mod 0= i 7 u/mod 0= or if i acc +! then loop acc @ ;\nsum-multiples .\n",
+ "ran": false,
+ "out": "",
+ "why": "the machine stopped: a stack past its end",
+ "instructions": 0,
+ "checked": 0,
+ "words": 0,
+ "pure": 0,
+ "machine": null,
+ "clean": false
+}
