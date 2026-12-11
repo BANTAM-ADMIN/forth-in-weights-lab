@@ -17,6 +17,8 @@ Ask Qwen whether a patch is ready. It can choose to call a Forth program inside 
 
 [Play the experiment in your browser](https://huggingface.co/spaces/DevParker/forth-in-weights) · [Source, runs and evidence](https://github.com/BANTAM-ADMIN/forth-in-weights-lab)
 
+A [local Docker web UI](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/tree/main/live) lets you try fresh sign-off questions and edit the Forth word.
+
 ## Run the actual weights
 
 The recorded backend is the stock CPU build of [llama.cpp at 779b413](https://github.com/ggml-org/llama.cpp/tree/779b413a673d8c05b3be7c7108bf5d5e45841f9b). With its `llama-server` on your path, install the Hugging Face CLI and run:

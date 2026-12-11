@@ -17,6 +17,8 @@ A Forth program can change the very next token this language model generates. Lo
 
 [Play the experiment in your browser](https://huggingface.co/spaces/DevParker/forth-in-weights) · [Source, runs and evidence](https://github.com/BANTAM-ADMIN/forth-in-weights-lab)
 
+**[Run this exact GGUF in your browser](https://devparker-forth-in-weights.static.hf.space/showcase/browser.html)**. The optional 1.92 GB download runs locally through WebAssembly. You can also select an existing copy of the file.
+
 ## Run the actual weights
 
 The recorded backend is the stock CPU build of [llama.cpp at 779b413](https://github.com/ggml-org/llama.cpp/tree/779b413a673d8c05b3be7c7108bf5d5e45841f9b). With its `llama-server` on your path, install the Hugging Face CLI and run:

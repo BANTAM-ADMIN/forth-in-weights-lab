@@ -26,6 +26,8 @@ Change the **program** and the model generates a different trace. Change **only 
 
 ## Watch Forth draw a Mandelbrot
 
+[![Time-compressed recording of 2,048 points being emitted by the Forth kernel](docs/media/mandelbrot-run.gif)](https://bantam-admin.github.io/forth-in-weights-lab/docs/forth-mandelbrot.html)
+
 This machine boots Wes Brown’s Hexaforth kernel. Type `: sq dup * ;` and the kernel compiles a new word into the transformer’s running memory. The drawing program uses that same mechanism to iterate a fixed-point Mandelbrot set and emit each escape count through a character port. The picture above is colored from those recorded counts.
 
 | Drawing the frame | Recorded result |
@@ -45,6 +47,8 @@ The early agent puts the loop itself in Forth. Its kernel compiles a 33-word por
 There is also a hidden-state arithmetic interface. A learned head selects operands and an operation, Forth executes it, and the value is written back into Qwen halfway through its layers. On 1,000 questions generated from Phi-4-mini phrasings per start, three runs reached **99.5–99.7%** against **13.9–14.8%** for the untouched model. On a separate set of 56 eligible human-written word problems, the tested gate opened once. Both results help explain what the interface learned. [Architecture, interventions and results](docs/results-join.md)
 
 ## Download and run
+
+[Browse the Hugging Face collection](https://huggingface.co/collections/DevParker/forth-in-weights-6b1c3e0cce0c9b0d730e864a).
 
 | Artifact | What to try |
 | --- | --- |
