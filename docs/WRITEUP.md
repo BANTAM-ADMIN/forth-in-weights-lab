@@ -1,5 +1,7 @@
 # How Forth in Weights works
 
+[**Qwen Loves Golden Gate Claude**](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/tree/main/golden-gate) · [Run the standalone GGUF](https://huggingface.co/DevParker/Qwen-Loves-Golden-Gate-Claude-4B-GGUF)
+
 ## Drawing with a transformer
 
 Pick a pixel in the [Mandelbrot replay](https://bantam-admin.github.io/forth-in-weights-lab/docs/forth-mandelbrot.html). Its color comes from an integer the Forth program wrote to the machine’s character port. You can see the instructions that produced it.

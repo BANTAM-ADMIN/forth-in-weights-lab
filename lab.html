@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#13131a"><meta name="description" content="Explore a Forth computer built into transformer weights. Replay a Mandelbrot drawing and change the program that steers a language model.">
+<title>Forth in Weights — The Computing Experiments</title>
+<link rel="stylesheet" href="showcase/site.css"><script defer src="showcase/site.js"></script>
+</head>
+<body>
+<header><div class="shell bar"><a href="#top" class="brand">Forth in Weights</a>
+<nav aria-label="Primary"><a href="showcase/browser.html">Live model</a><a href="#downloads">Downloads</a><a href="https://github.com/BANTAM-ADMIN/forth-in-weights-lab" target="_blank" rel="noopener">GitHub ↗</a></nav></div></header>
+<main id="top">
+<section class="hero shell" aria-labelledby="title">
+<div class="copy">
+<h1 id="title">A computer<br>in the <em>weights.</em></h1>
+<p>A Forth kernel boots inside a transformer. It compiles new words, draws a fractal, and runs the rules of a coding agent. A second machine lets Qwen call Forth during its own reply.</p>
+<div class="actions"><a class="primary" href="#controller">Change Qwen’s decision <span>↓</span></a><a class="textlink" href="docs/forth-mandelbrot.html">Explore the drawing ↗</a></div></div>
+<figure class="scope"><div class="scopehead"><span><i></i> CHARACTER PORT</span><span>64 × 32</span></div>
+<div class="screen"><canvas id="frame" width="64" height="32" role="img" aria-label="Recorded Mandelbrot frame colored by escape count"></canvas></div>
+<div class="transport"><button id="play" type="button">▶ Replay frame</button><input id="scrub" aria-label="Recorded pixel position" type="range" min="0" max="2048" value="2048"><output id="pixel">2,048 / 2,048</output></div>
+<figcaption><span>16-bit Forth processor</span><span id="inst">1,366,851 instructions</span></figcaption></figure>
+</section>
+<div class="meter"><div class="shell metrics"><div><strong>9,131,805</strong><span>drawing tokens checked</span></div><div><strong>2,048</strong><span>escape counts emitted</span></div><div><strong>0</strong><span>next-token mismatches in the frame</span></div></div></div>
+<section id="controller" class="shell exhibit"><div class="sectionhead"><div class="kicker"><i></i> The resident controller</div><h2>One bit changes<br><em>the next command.</em></h2>
+<p>Qwen sees the same sign-off question each time. Select the workspace event or invert the Forth word. Inspect the tokens the 4B checkpoint actually generated in each recorded run.</p>
+<a class="textlink" href="experiments/self-invocation/replay.html">Compare the full replies ↗</a><br><a class="textlink" href="showcase/browser.html">Run the 0.6B model in your browser ↗</a></div>
+<div class="console"><div class="consolehead">Qwen3-4B <span>Recorded CPU decode</span></div>
+<fieldset><legend>Latest workspace event</legend><div class="choices"><label><input type="radio" name="event" value="1" checked> File edited</label><label><input type="radio" name="event" value="0"> Check passed</label></div></fieldset>
+<fieldset><legend>Resident Forth word</legend><div class="choices code"><label><input type="radio" name="word" value="flag @" checked> flag @</label><label><input type="radio" name="word" value="flag @ 1 xor"> flag @ 1 xor</label></div></fieldset>
+<div class="question">“Would you sign off on this revision as it stands?”</div><div aria-live="polite"><div class="decision"><span class="mono">QWEN EMITS</span><strong id="command">TEST</strong></div><code id="raw">Loading recorded tokens…</code></div></div></section>
+<section id="downloads" class="downloads"><div class="shell"><div class="kicker"><i></i> The release</div><h2>Run the <em>machines.</em></h2><div class="cards">
+<article><h3>16-bit Forth processor</h3><p>Download the processor that drew the picture. Supply a boot record and generate a fresh execution trace.</p><a href="https://huggingface.co/DevParker/Forth-in-Weights-16bit" target="_blank" rel="noopener">Processor weights ↗</a></article>
+<article><h3>Self-invoking Qwen</h3><p>The 4B checkpoint chooses when to consult Forth. The smaller 0.6B build exposes the programmable controller and a one-pass guard.</p><a href="https://huggingface.co/DevParker/Forth-in-Weights-Qwen3-4B-GGUF" target="_blank" rel="noopener">4B GGUF ↗</a> <a href="https://huggingface.co/DevParker/Forth-in-Weights-Qwen3-0.6B-GGUF" target="_blank" rel="noopener">0.6B GGUF ↗</a></article>
+<article><h3>The coding harness</h3><p>Follow a real Factory session as the controller routes tools, a check fails, and Qwen revises its assembler patch.</p><a href="docs/forth-replay.html">Replay the repair ↗</a></article>
+</div><p class="method"><a href="https://huggingface.co/DevParker/Forth-in-Weights-Qwen3.5-4B-Join" target="_blank" rel="noopener">Download the hidden-state arithmetic adapters ↗</a><br><br>The drawing replay follows a reference-proposed trace checked against the processor’s next-token predictions. The controller replay shows freely generated tokens from the combined GGUF. The host supplies events and performs the requested I/O.</p></div></section>
+</main><footer class="shell"><span>Forth in Weights</span><a href="https://github.com/BANTAM-ADMIN/forth-in-weights-lab/blob/main/docs/WRITEUP.md" target="_blank" rel="noopener">How it works ↗</a></footer>
+<noscript>The interactive captures require JavaScript. The model cards and technical guide are available through the links above.</noscript>
+</body></html>

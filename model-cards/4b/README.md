@@ -13,6 +13,8 @@ tags:
 
 # Forth in Weights · Qwen3-4B
 
+**Looking for [Qwen Loves Golden Gate Claude](https://huggingface.co/DevParker/Qwen-Loves-Golden-Gate-Claude-4B-GGUF)?** That standalone GGUF adds a Forth-controlled activation patch to this checkpoint. [Compare the replies](https://huggingface.co/spaces/DevParker/forth-in-weights).
+
 Ask Qwen whether a patch is ready. It can choose to call a Forth program inside its own weights, execute the instructions during decoding, and turn the result into its next command. Change the word while keeping the question and workspace event fixed, and the command can flip from `TEST` to `CLOSE`.
 
 [Play the experiment in your browser](https://huggingface.co/spaces/DevParker/forth-in-weights) · [Source, runs and evidence](https://github.com/BANTAM-ADMIN/forth-in-weights-lab)

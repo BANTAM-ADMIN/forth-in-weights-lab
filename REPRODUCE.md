@@ -1,5 +1,7 @@
 # Reproduce the demonstrations
 
+[**Qwen Loves Golden Gate Claude**](https://github.com/BANTAM-ADMIN/forth-in-weights-lab/tree/main/golden-gate) · [Run the standalone GGUF](https://huggingface.co/DevParker/Qwen-Loves-Golden-Gate-Claude-4B-GGUF)
+
 The [public exhibit](https://huggingface.co/spaces/DevParker/forth-in-weights) replays captured runs and works in a browser without model downloads. For fresh inference, start with one of the following paths.
 
 ## Run Qwen with a resident Forth word
